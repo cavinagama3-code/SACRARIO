@@ -1,0 +1,32 @@
+# Tarefas
+
+## Marco A — Primeiro protótipo navegável (sprints 0 e 1) · implementado, falta aceite no aparelho
+
+Critérios de aceite:
+
+- [x] Projeto Expo + TypeScript estrito executa (`npx expo start`).
+- [x] Tela do Oratório no tema Noite com terço, Bíblia e caderno dentro da cena.
+- [x] Área de toque acompanha cada objeto em larguras diferentes (testado em 320 e 375 px na web; ≥ 48 dp por teste automático).
+- [x] Terço → "Terço guiado"; Bíblia → "Liturgia do dia"; caderno → "Plano do dia"; cada destino identificado como protótipo.
+- [x] Voltar ao oratório (botão na tela, seta do cabeçalho, voltar do sistema).
+- [x] Lista acessível leva aos mesmos destinos (mesmo registro de rotas).
+- [x] Áreas Oratório, Oração, Plano e Configurações acessíveis pelas abas.
+- [ ] **Aceite no Android da Ana**: abrir, reconhecer e tocar os três objetos, voltar, repetir pela lista.
+- [ ] Conferir com TalkBack ligado e com fonte grande no aparelho.
+
+## Próximo: Marco B — Oratório pessoal (sprint 2)
+
+Primeira tarefa concreta (B1): **escolher o santo de devoção entre três opções locais e salvar.**
+
+- Introduzir `expo-sqlite` com migração versionada (`versao 1`: tabela `preferencias`).
+- Camada `src/persistencia/` com ler/salvar preferências; testes da migração.
+- Três santos desenhados como variantes (Nossa Senhora como padrão).
+- Tela de escolha a partir de Configurações; a cena mostra a escolha.
+- Aceite: trocar o santo, fechar o app por completo, reabrir em modo avião e ver o santo escolhido.
+
+Demais tarefas do Marco B, em ordem:
+
+- B2: salvar também o modo cena/lista (hoje fica só na memória).
+- B3: 2–3 cores (madeira/toalha) salvas.
+- B4: portas que abrem e fecham por toque, com movimento simples e versão estática quando "reduzir movimento" estiver ligado.
+- B5: separar fundo, portas, santo e objetos em camadas substituíveis.
