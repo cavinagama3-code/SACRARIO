@@ -15,19 +15,22 @@ Critérios de aceite:
 - [ ] **Aceite no Android da Ana** (com a composição sem portas): abrir, reconhecer e tocar os três objetos, voltar, repetir pela lista.
 - [ ] Conferir com TalkBack ligado e com fonte grande no aparelho.
 
-## Próximo: Marco B — Oratório pessoal (sprint 2)
+## Marco B — Oratório pessoal (sprint 2) · em andamento
 
-Primeira tarefa concreta (B1): **escolher o santo de devoção entre três opções locais e salvar.**
+### B1 — Santo de devoção salvo · implementado, falta aceite no aparelho
 
-- Introduzir `expo-sqlite` com migração versionada (`versao 1`: tabela `preferencias`).
-- Camada `src/persistencia/` com ler/salvar preferências; testes da migração.
-- Três santos desenhados como variantes (Nossa Senhora como padrão).
-- Tela de escolha a partir de Configurações; a cena mostra a escolha.
-- Aceite: trocar o santo, fechar o app por completo, reabrir em modo avião e ver o santo escolhido.
+- [x] `expo-sqlite` com migração versionada (versão 1: tabela `preferencias`, chave e valor).
+- [x] Camada `src/persistencia/` (SQLite no aparelho; localStorage só no navegador); testes das migrações.
+- [x] Três santos: Nossa Senhora (padrão), Nossa Senhora Aparecida, São José.
+- [x] Escolha em Configurações → "Santo de devoção"; a cena mostra a escolha na hora.
+- [x] Valor salvo desconhecido volta ao padrão sem quebrar o app.
+- [x] Navegador: a escolha permanece após recarregar a página.
+- [ ] **Aceite no Android**: trocar o santo, fechar o app por completo (tirar dos recentes), reabrir e ver o santo escolhido.
+- [ ] Reabrir em modo avião (depende da versão instalável do Marco E; no Expo Go o código vem do computador).
 
-Demais tarefas do Marco B, em ordem:
+### Próximas tarefas do Marco B, em ordem
 
-- B2: salvar também o modo cena/lista (hoje fica só na memória).
+- **B2 (próxima):** salvar também o modo cena/lista (hoje fica só na memória). Usa a mesma tabela, chave `modoExibicao`; sem nova migração.
 - B3: 2–3 cores (madeira/toalha) salvas.
 - B4: resposta visual simples ao tocar nos objetos, com versão estática quando "reduzir movimento" estiver ligado.
 - B5: separar fundo, moldura, santo e objetos em camadas substituíveis.

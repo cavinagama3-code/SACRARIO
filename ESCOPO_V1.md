@@ -56,6 +56,8 @@ especificação v0.3 (seções 5.2, 5.3, 5.7, S01, S02, S10) e no planejamento (
 | D5 | 02/12/2026 | Lista sugerida por padrão com leitor de tela ou fonte ≥ 150% (v0.3, S12); a pessoa pode mudar | Acessibilidade |
 | D6 | 02/12/2026 | Saudação fixa "Que bom ter você aqui", sem nome nem hora | Ainda não há nome do usuário; tom acolhedor |
 | D7 | 02/12/2026 | Fontes do sistema (serifa nos títulos) | Cormorant/Plus Jakarta (OFL) entram com a arte definitiva |
+| D9 | 02/12/2026 | Santos do alpha: Nossa Senhora (padrão), Nossa Senhora Aparecida, São José | Três opções locais pedidas no Marco B; Aparecida pela devoção brasileira, São José como santo masculino. Trocável |
+| D10 | 02/12/2026 | Preferências em tabela chave/valor (`preferencias`) no SQLite; no navegador, localStorage | Novas preferências (modo, cores) entram sem nova migração; o navegador serve só para testar layout |
 | D8 | 02/12/2026 | **Oratório sem portas**: removidas as camadas das portas; moldura alargada (papel 280×360), filete dourado, halo e base de madeira | Decisão da Ana: entrar e já ver e tocar os objetos. As portas eram só decoração; não havia gesto, estado salvo nem oração da noite ligada a elas |
 
 ## Conteúdo e direitos (pendências)
@@ -64,6 +66,6 @@ especificação v0.3 (seções 5.2, 5.3, 5.7, S01, S02, S10) e no planejamento (
 |---|---|
 | Textos devocionais | Nenhum no app ainda. Exigem fonte, versão e permissão registradas antes de entrar (Marco C) |
 | Liturgia do dia | Sem fonte licenciada. A tela diz isso explicitamente |
-| Arte do oratório | Desenho provisório próprio (Views). Imagem de santo a ser revisada antes de distribuir |
+| Arte do oratório | Desenho provisório próprio (Views). Imagens dos três santos (Nossa Senhora, Aparecida, São José) a revisar com padre/teólogo antes de distribuir |
 | Nome "Sacrário" | Provisório; ouvir padre/teólogo e consultar INPI (v0.3, seção 1) |
 | Aprovação eclesiástica, licenças, parcerias | Nenhuma existe. Não declarar no app |

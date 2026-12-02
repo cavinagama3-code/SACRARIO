@@ -129,6 +129,46 @@ export function NossaSenhora({ s }: Props) {
   );
 }
 
+/** Nossa Senhora Aparecida: coroa, rosto moreno e manto triangular com borda dourada. */
+export function Aparecida({ s }: Props) {
+  return (
+    <View style={{ flex: 1 }}>
+      <View style={triangulo(s, 0, 14, 44, 110, cores.ouro)} />
+      <View style={triangulo(s, 3, 21, 38, 103, cores.mantoAparecida)} />
+      <View style={circulo(s, 22, 21, 12, cores.peleMorena)} />
+      <View style={circulo(s, 22, 46, 6, cores.peleMorena)} />
+      <View style={peca(s, 13, 6, 18, 7, { backgroundColor: cores.ouro, borderRadius: 1.5 * s })} />
+      <View style={triangulo(s, 12, 0, 6, 7, cores.ouro)} />
+      <View style={triangulo(s, 19, 0, 6, 7, cores.ouro)} />
+      <View style={triangulo(s, 26, 0, 6, 7, cores.ouro)} />
+    </View>
+  );
+}
+
+/** São José: manto marrom sobre túnica verde, barba e o lírio. */
+export function SaoJose({ s }: Props) {
+  return (
+    <View style={{ flex: 1 }}>
+      <View
+        style={peca(s, 7, 0, 30, 30, {
+          borderWidth: 2 * s,
+          borderColor: cores.ouro,
+          borderRadius: 15 * s,
+        })}
+      />
+      <View style={triangulo(s, 0, 24, 44, 100, cores.mantoJose)} />
+      <View style={triangulo(s, 13, 46, 18, 78, cores.tunicaJose)} />
+      <View style={circulo(s, 22, 19, 19, cores.cabeloJose)} />
+      <View style={circulo(s, 22, 16, 12, cores.pele)} />
+      <View style={peca(s, 34, 30, 2, 38, { backgroundColor: cores.folha })} />
+      <View style={circulo(s, 35, 28, 7, cores.linho)} />
+      <View style={circulo(s, 31, 33, 6, cores.linho)} />
+      <View style={circulo(s, 39, 33, 6, cores.linho)} />
+      <View style={circulo(s, 34, 62, 6, cores.pele)} />
+    </View>
+  );
+}
+
 export function Flores({ s }: Props) {
   return (
     <View style={{ flex: 1 }}>

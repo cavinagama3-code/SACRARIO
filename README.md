@@ -55,9 +55,13 @@ src/
     layoutCena.ts      geometria da cena: posição de cada objeto e sua área de toque
     CenaOratorio.tsx   desenha a cena e os botões dos objetos
     desenhos.tsx       arte provisória feita com Views (troque aqui)
+    santos.ts          catálogo dos santos de devoção
   navegacao/
     destinos.ts        registro único: objeto -> destino -> rota (cena e lista usam o mesmo)
-  preferencias/        modo cena/lista (em memória no Marco A)
+  persistencia/
+    migracoes.ts       migrações versionadas do SQLite (nunca edite uma já publicada)
+    armazenamento.ts   SQLite no aparelho (.web.ts: localStorage só para o navegador)
+  preferencias/        santo salvo; modo cena/lista (ainda em memória)
   tema/noite.ts        cores e tamanhos do tema Noite
   componentes/         botões, lista e tela provisória
   dominio/             funções puras (data por extenso)

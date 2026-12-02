@@ -13,7 +13,7 @@ import { cores, espaco, texto } from '@/tema/noite';
 /** Tela inicial: o oratório, em cena ilustrada ou em lista. */
 export default function TelaOratorio() {
   const { width, height } = useWindowDimensions();
-  const { modoExibicao, escolherModo } = usePreferencias();
+  const { modoExibicao, escolherModo, santo } = usePreferencias();
   const abrir = useAbrirDestino();
 
   // A cena ocupa a largura útil (16 dp de cada lado) e no máximo ~60% da altura.
@@ -32,7 +32,7 @@ export default function TelaOratorio() {
         {modoExibicao === 'cena' ? (
           <>
             <View style={styles.cena}>
-              <CenaOratorio s={s} onTocarObjeto={(objeto) => abrir(destinoDoObjeto(objeto).id)} />
+              <CenaOratorio s={s} santo={santo} onTocarObjeto={(objeto) => abrir(destinoDoObjeto(objeto).id)} />
             </View>
             <Text style={styles.dica}>Toque no terço, na Bíblia ou no caderno.</Text>
             <Botao

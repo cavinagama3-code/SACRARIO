@@ -1,7 +1,8 @@
 import { Pressable, StyleSheet, View } from 'react-native';
 import { destinoDoObjeto } from '@/navegacao/destinos';
 import { cores } from '@/tema/noite';
-import { Biblia, Brasao, Caderno, Flores, NossaSenhora, Terco } from './desenhos';
+import { Aparecida, Biblia, Brasao, Caderno, Flores, NossaSenhora, SaoJose, Terco } from './desenhos';
+import type { SantoId } from './santos';
 import {
   areaDeToque,
   CENA,
@@ -15,7 +16,15 @@ import {
 type Props = {
   /** Escala calculada por escalaDaCena(). */
   s: number;
+  /** Santo de devoção escolhido pela pessoa. */
+  santo: SantoId;
   onTocarObjeto: (objeto: ObjetoTocavel) => void;
+};
+
+const DESENHOS_SANTO: Record<SantoId, (p: { s: number }) => React.JSX.Element> = {
+  'nossa-senhora': NossaSenhora,
+  aparecida: Aparecida,
+  'sao-jose': SaoJose,
 };
 
 const DESENHOS: Record<ObjetoTocavel, (p: { s: number }) => React.JSX.Element> = {
@@ -29,8 +38,10 @@ const DESENHOS: Record<ObjetoTocavel, (p: { s: number }) => React.JSX.Element> =
  * Camada 1: decoração, escondida do leitor de tela e sem receber toques.
  * Camada 2: objetos tocáveis, cada um um botão com rótulo próprio.
  */
-export function CenaOratorio({ s, onTocarObjeto }: Props) {
+export function CenaOratorio({ s, santo, onTocarObjeto }: Props) {
   const d = DECORACAO;
+  // Proteção extra: nunca deixa o nicho vazio nem quebra a tela.
+  const Santo = DESENHOS_SANTO[santo] ?? NossaSenhora;
   return (
     <View
       style={{ width: CENA.largura * s, height: CENA.altura * s }}
@@ -99,8 +110,8 @@ export function CenaOratorio({ s, onTocarObjeto }: Props) {
         <View style={[styles.abs, escalar(d.brasao, s)]}>
           <Brasao s={s} />
         </View>
-        <View style={[styles.abs, escalar(d.santa, s)]}>
-          <NossaSenhora s={s} />
+        <View style={[styles.abs, escalar(d.santa, s)]} testID={`santo-${santo}`}>
+          <Santo s={s} />
         </View>
         <View
           style={[
