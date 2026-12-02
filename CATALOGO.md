@@ -94,7 +94,7 @@ o catálogo registra qual foi escolhida.
 | Alma de Cristo | Opus Dei, Livro de Orações (seção 197) e A12 | Redação do app mistura variantes ("Do inimigo maligno" + "por todos os séculos"). **Escolher uma na revisão** |
 | Oração a São Miguel (Leão XIII) | Canção Nova, Blog da Redação | **Texto alinhado** à fonte (só pontuação e "nosso refúgio"). Opus Dei/Vatican News usam tradução nova, diferente |
 | Descanso eterno | Opus Dei, Livro de Orações (seção 198, "Preces") | **Texto alinhado** à fonte ("brilhe sobre eles") |
-| Oferecimento do dia | Nenhuma com esta redação. Apostolado da Oração Brasil publica outro texto oficial | **Decisão sua**: manter a forma tradicional (citando livro impresso) ou trocar pelo texto atual do Apostolado |
+| Oferecimento do dia | Nenhuma com esta redação. Apostolado da Oração Brasil publica outro texto oficial | **Mantida a forma tradicional** (decisão da Ana, 02/12/2026, D17). Falta registrar um livro impresso como fonte |
 | Bênção antes das refeições | Opus Dei (seção 198): "a nós e a estes dons que da vossa liberalidade recebemos" | Redação do app difere; escolher na revisão |
 | Ação de graças depois das refeições | Opus Dei (seção 198): "Deus onipotente… por todos os séculos dos séculos" | Redação do app difere; escolher na revisão |
 

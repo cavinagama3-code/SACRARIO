@@ -639,7 +639,7 @@ function oracoesSimples(): Devocao[] {
     // Vida diária
     { id: 'oferecimento-do-dia', titulo: 'Oferecimento do dia', nomesAlternativos: ['Oferecimento diário', 'Apostolado da Oração'], tipo: 'oracao', intencoes: [], etiquetas: ['manhã', 'Sagrado Coração'], versao: tradicional('oferecimento-do-dia.apostolado-oracao', T.oferecimentoDia, [
       f('Apostolado da Oração Brasil – MEJ', 'https://aomej.org.br/oracoes/oferecimento-diario', 'existencia', 'pt-BR', 'Texto atual oficial é outro (dirigido a "Deus, nosso Pai")'),
-    ], 'Forma tradicional (Divino Coração de Jesus). Nenhuma fonte institucional pt-BR encontrada com esta redação: decidir na revisão entre manter (citando livro impresso) ou trocar pelo texto atual do Apostolado.') },
+    ], 'Forma tradicional (Divino Coração de Jesus), mantida por decisão da Ana em 02/12/2026 (D17). Nenhuma fonte institucional pt-BR online com esta redação; registrar um livro impresso na revisão.') },
     { id: 'bencao-mesa', titulo: 'Bênção antes das refeições', nomesAlternativos: ['Oração antes das refeições', 'Bênção da mesa'], tipo: 'oracao', intencoes: ['familia', 'agradecimento'], etiquetas: ['refeição', 'almoço', 'jantar'], versao: tradicional('bencao-mesa.tradicional', T.bencaoMesa, [
       f(OPUS, 'https://opusdei.org/pt-br/prayers/section/?section1=198', 'existencia', 'pt-BR', 'Mais próxima, não idêntica: "a nós e a estes dons que da vossa liberalidade recebemos"'),
     ], 'Fórmula breve tradicional ("Benedic, Domine"). A redação do app não coincide com a fonte: escolher na revisão.') },

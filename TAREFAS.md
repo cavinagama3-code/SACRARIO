@@ -57,7 +57,9 @@ Pedido da Ana em 02/12/2026: o terço do oratório abre a aba Rezar, com terço 
 - [ ] TalkBack e fonte 200% no leitor do terço e na aba Rezar.
 - [ ] Revisão dos textos por padre/teólogo (todos em "revisão pendente").
 - [ ] Decidir sobre o Supabase (D14) e buscar fontes para os 20 itens do inventário.
-- [ ] Escolher a redação de Alma de Cristo, refeições e Oferecimento do dia (CATALOGO.md).
+- [x] Oferecimento do dia: manter a forma tradicional (D17).
+- [ ] Escolher a redação de Alma de Cristo e das orações das refeições (CATALOGO.md).
+- [ ] Registrar um livro impresso como fonte do Oferecimento do dia.
 - [ ] Pedir permissão por escrito se quiser uma novena com texto offline (D16).
 
 O Marco B (B2 a B5) continua na ordem acima depois do aceite desta etapa.
