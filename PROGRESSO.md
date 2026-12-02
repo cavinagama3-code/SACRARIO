@@ -8,10 +8,11 @@
 - Novena de São José: sem edição com permissão de redistribuição → entra como "Ler na fonte"
   (Rádio Canção Nova, nove dias) com acompanhamento de dias. Nenhuma novena tem texto no app (D16).
 - Seis orações sem fonte: fontes mais próximas registradas; São Miguel e Descanso eterno alinhados à fonte;
-  Oferecimento do dia: mantida a forma tradicional (D17). Alma de Cristo e refeições aguardam escolha (ver CATALOGO.md).
+  Oferecimento do dia: mantida a forma tradicional (D17). Alma de Cristo e refeições: redação do Opus Dei,
+  em "Ler na fonte" (D18), mesmos ids de devoção. Orações rezáveis offline: 25.
 - Supabase continua pausado.
 
-**Automatizado (passou):** 	sc sem erros; jest 11 suítes, 97 testes (novos: São José "dia 4 de 9" após
+**Automatizado (passou):** 	sc sem erros; jest 11 suítes, 98 testes (novos: São José "dia 4 de 9" após
 reabrir; nenhuma novena com texto no app; busca "novena sao jose"); expo-doctor 20/20.
 
 **Ainda não verificado (depende do seu aparelho):** gerar o APK (exige seu login no Expo), instalar,

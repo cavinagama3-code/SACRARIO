@@ -76,6 +76,14 @@ function externa(id: string, urlLeitura: string, fontes: Fonte[], observacao?: s
   };
 }
 
+/**
+ * Redação já escolhida e com fonte pt-BR identificada, mas sem permissão para copiar no app:
+ * fica em "Ler na fonte" e continua em revisão pastoral pendente.
+ */
+function escolhidaNaFonte(id: string, urlLeitura: string, fontes: Fonte[], observacao: string): Versao {
+  return { ...externa(id, urlLeitura, fontes, observacao), estadoEditorial: 'revisao-pendente' };
+}
+
 function inventario(id: string, fontes: Fonte[], observacao: string, edicao?: string): Versao {
   return {
     id,
@@ -130,12 +138,6 @@ const T = {
     'Oremos: Ó Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo, concedei-nos ' +
     'que no mesmo Espírito saibamos o que é reto e gozemos sempre da sua consolação. ' +
     'Por Cristo, nosso Senhor. Amém.',
-  almaDeCristo:
-    'Alma de Cristo, santificai-me.\nCorpo de Cristo, salvai-me.\nSangue de Cristo, inebriai-me.\n' +
-    'Água do lado de Cristo, lavai-me.\nPaixão de Cristo, confortai-me.\nÓ bom Jesus, ouvi-me.\n' +
-    'Dentro de vossas chagas, escondei-me.\nNão permitais que eu me separe de vós.\n' +
-    'Do inimigo maligno, defendei-me.\nNa hora da minha morte, chamai-me\ne mandai-me ir para vós,\n' +
-    'para que com os vossos santos vos louve\npor todos os séculos dos séculos. Amém.',
   comunhaoEspiritual:
     'Meu Jesus, eu creio que estais presente no Santíssimo Sacramento do altar. Amo-vos sobre todas as ' +
     'coisas e desejo receber-vos em minha alma. Já que agora não posso receber-vos sacramentalmente, ' +
@@ -171,12 +173,6 @@ const T = {
     'sofrimentos deste dia, em reparação das ofensas por que sois ofendido e por todas as intenções pelas ' +
     'quais continuamente vos imolais sobre o altar. Eu vo-los ofereço, em particular, pelas intenções do ' +
     'Santo Padre para este mês. Amém.',
-  bencaoMesa:
-    'Abençoai-nos, Senhor, e a estes dons que recebemos da vossa generosidade. ' +
-    'Por Cristo, nosso Senhor. Amém.',
-  gracasMesa:
-    'Nós vos damos graças, Deus todo-poderoso, por todos os vossos benefícios. ' +
-    'Vós que viveis e reinais para sempre. Amém.',
   anjoMeuDeus:
     'Meu Deus, eu creio, adoro, espero e amo-vos. Peço-vos perdão para os que não creem, não adoram, ' +
     'não esperam e não vos amam.\n\n(O anjo ensinou a rezá-la três vezes.)',
@@ -617,10 +613,11 @@ function oracoesSimples(): Devocao[] {
     { id: 'veni-creator', titulo: 'Veni Creator Spiritus', nomesAlternativos: ['Vinde, Espírito Criador', 'Veni Creator'], tipo: 'hino', intencoes: [], etiquetas: ['Espírito Santo', 'Pentecostes'], resumo: 'Hino. Texto integral no Livro de Orações do Opus Dei.', versao: externa('veni-creator.opusdei', URL_OPUS(194), [opus(194)]) },
     { id: 'veni-sancte-spiritus', titulo: 'Sequência de Pentecostes', nomesAlternativos: ['Veni Sancte Spiritus', 'Vinde, ó Santo Espírito'], tipo: 'hino', intencoes: [], etiquetas: ['Espírito Santo', 'Pentecostes'], resumo: 'Sequência. Texto integral no Livro de Orações do Opus Dei.', versao: externa('veni-sancte-spiritus.opusdei', URL_OPUS(194), [opus(194)]) },
     // Eucarísticas e de louvor
-    { id: 'alma-de-cristo', titulo: 'Alma de Cristo', nomesAlternativos: ['Anima Christi'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'comunhão'], versao: tradicional('alma-de-cristo.tradicional', T.almaDeCristo, [
-      f(OPUS, 'https://opusdei.org/pt-br/prayers/section/?section1=197&section2=37', 'existencia', 'pt-BR', 'Mais próxima, não idêntica: "Dentro das vossas chagas", "Do espírito maligno", "para que vos louve com os vossos santos"'),
-      f(A12, 'https://www.a12.com/redacaoa12/oracoes/oracao-alma-de-cristo-encontro-com-jesus-eucaristico', 'existencia', 'pt-BR', 'Variante corrente no Brasil; termina "pelos séculos dos séculos"'),
-    ], 'Oração tradicional (séc. XIV). A redação do app não coincide com nenhuma fonte institucional pt-BR (mistura variantes): escolher uma na revisão.') },
+    { id: 'alma-de-cristo', titulo: 'Alma de Cristo', nomesAlternativos: ['Anima Christi', 'Aspirações ao Santíssimo Redentor'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'comunhão'], resumo: 'Redação escolhida: Livro de Orações do Opus Dei. Texto na fonte.', versao: escolhidaNaFonte('alma-de-cristo.opusdei', URL_OPUS(197) + '&section2=37', [
+      f(OPUS, 'https://opusdei.org/pt-br/prayers/section/?section1=197&section2=37', 'roteiro', 'pt-BR', 'Subseção "Aspirações ao Santíssimo Redentor"; no PDF, p. 55, "Invocações ao Santíssimo Redentor"'),
+      f(OPUS, 'https://multimedia.opusdei.org/pdf/pt/oracoes.pdf', 'roteiro', 'pt-BR', 'PDF "Orações", © Escritório de Informação do Opus Dei no Brasil'),
+      f(A12, 'https://www.a12.com/redacaoa12/oracoes/oracao-alma-de-cristo-encontro-com-jesus-eucaristico', 'existencia', 'pt-BR', 'Variante corrente no Brasil (não escolhida)'),
+    ], 'Oração tradicional (séc. XIV). Redação do Opus Dei escolhida em 02/12/2026; fica em "Ler na fonte" até haver permissão de redistribuição.') },
     { id: 'comunhao-espiritual', titulo: 'Comunhão espiritual', nomesAlternativos: ['Oração da comunhão espiritual', 'Santo Afonso'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'Santíssimo'], versao: tradicional('comunhao-espiritual.santo-afonso', T.comunhaoEspiritual, [opus(193, 'Conferência')], 'Fórmula atribuída a Santo Afonso de Ligório; há outras.') },
     { id: 'adoro-te-devote', titulo: 'Adoro te devote', nomesAlternativos: ['Adoro-te devotamente', 'São Tomás de Aquino'], tipo: 'hino', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'Santíssimo'], resumo: 'Hino. Texto integral no Livro de Orações do Opus Dei.', versao: externa('adoro-te-devote.opusdei', URL_OPUS(193), [opus(193)]) },
     { id: 'tantum-ergo', titulo: 'Tantum Ergo', nomesAlternativos: ['Tão sublime sacramento', 'Pange lingua'], tipo: 'hino', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'bênção do Santíssimo'], resumo: 'Últimas estrofes do hino Pange lingua, no Livro de Orações do Opus Dei.', versao: externa('tantum-ergo.opusdei', URL_OPUS(193), [opus(193, 'Dentro do "Pange, língua"')]) },
@@ -640,12 +637,14 @@ function oracoesSimples(): Devocao[] {
     { id: 'oferecimento-do-dia', titulo: 'Oferecimento do dia', nomesAlternativos: ['Oferecimento diário', 'Apostolado da Oração'], tipo: 'oracao', intencoes: [], etiquetas: ['manhã', 'Sagrado Coração'], versao: tradicional('oferecimento-do-dia.apostolado-oracao', T.oferecimentoDia, [
       f('Apostolado da Oração Brasil – MEJ', 'https://aomej.org.br/oracoes/oferecimento-diario', 'existencia', 'pt-BR', 'Texto atual oficial é outro (dirigido a "Deus, nosso Pai")'),
     ], 'Forma tradicional (Divino Coração de Jesus), mantida por decisão da Ana em 02/12/2026 (D17). Nenhuma fonte institucional pt-BR online com esta redação; registrar um livro impresso na revisão.') },
-    { id: 'bencao-mesa', titulo: 'Bênção antes das refeições', nomesAlternativos: ['Oração antes das refeições', 'Bênção da mesa'], tipo: 'oracao', intencoes: ['familia', 'agradecimento'], etiquetas: ['refeição', 'almoço', 'jantar'], versao: tradicional('bencao-mesa.tradicional', T.bencaoMesa, [
-      f(OPUS, 'https://opusdei.org/pt-br/prayers/section/?section1=198', 'existencia', 'pt-BR', 'Mais próxima, não idêntica: "a nós e a estes dons que da vossa liberalidade recebemos"'),
-    ], 'Fórmula breve tradicional ("Benedic, Domine"). A redação do app não coincide com a fonte: escolher na revisão.') },
-    { id: 'gracas-mesa', titulo: 'Ação de graças depois das refeições', nomesAlternativos: ['Agradecimento depois da refeição'], tipo: 'oracao', intencoes: ['familia', 'agradecimento'], etiquetas: ['refeição'], versao: tradicional('gracas-mesa.tradicional', T.gracasMesa, [
-      f(OPUS, 'https://opusdei.org/pt-br/prayers/section/?section1=198', 'existencia', 'pt-BR', 'Mais próxima, não idêntica: "Deus onipotente", "por todos os séculos dos séculos"'),
-    ], 'Fórmula breve tradicional ("Agimus tibi gratias"). A redação do app não coincide com a fonte: escolher na revisão.') },
+    { id: 'bencao-mesa', titulo: 'Bênção antes das refeições', nomesAlternativos: ['Oração antes das refeições', 'Bênção da mesa', 'Bênção dos alimentos'], tipo: 'oracao', intencoes: ['familia', 'agradecimento'], etiquetas: ['refeição', 'almoço', 'jantar'], resumo: 'Redação escolhida: Livro de Orações do Opus Dei, seção "Preces". Texto na fonte.', versao: escolhidaNaFonte('bencao-mesa.opusdei', URL_OPUS(198), [
+      opus(198, 'Subseção "Preces", bênção dos alimentos ("Abençoai-nos, Senhor, a nós e a estes dons…"); no PDF, p. 77–78, "Benção dos alimentos"'),
+      f(OPUS, 'https://multimedia.opusdei.org/pdf/pt/oracoes.pdf', 'roteiro', 'pt-BR', 'Mesmo texto no PDF "Orações", © Escritório de Informação do Opus Dei no Brasil'),
+    ], 'Fórmula tradicional "Benedic, Domine". Redação do Opus Dei escolhida em 02/12/2026; fica em "Ler na fonte" até haver permissão de redistribuição.') },
+    { id: 'gracas-mesa', titulo: 'Ação de graças depois das refeições', nomesAlternativos: ['Agradecimento depois da refeição'], tipo: 'oracao', intencoes: ['familia', 'agradecimento'], etiquetas: ['refeição'], resumo: 'Redação escolhida: Livro de Orações do Opus Dei, seção "Preces". Texto na fonte.', versao: escolhidaNaFonte('gracas-mesa.opusdei', URL_OPUS(198), [
+      opus(198, 'Subseção "Preces", ação de graças depois das refeições ("Nós vos damos graças, Deus onipotente…"); no PDF, p. 77–78'),
+      f(OPUS, 'https://multimedia.opusdei.org/pdf/pt/oracoes.pdf', 'roteiro', 'pt-BR', 'Mesmo texto no PDF "Orações", © Escritório de Informação do Opus Dei no Brasil'),
+    ], 'Fórmula tradicional "Agimus tibi gratias". Redação do Opus Dei escolhida em 02/12/2026; fica em "Ler na fonte" até haver permissão de redistribuição.') },
     // Fátima
     { id: 'fatima-meu-deus-eu-creio', titulo: 'Oração do Anjo: Meu Deus, eu creio', nomesAlternativos: ['Meu Deus, eu creio, adoro, espero e amo-vos', 'Oração do Perdão'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Fátima', 'anjo'], versao: tradicional('fatima-meu-deus-eu-creio.fatima', T.anjoMeuDeus, [FONTE_FATIMA], 'Ensinada pelo Anjo aos pastorinhos (1916). Adaptada para o português do Brasil.') },
     { id: 'fatima-santissima-trindade', titulo: 'Oração do Anjo à Santíssima Trindade', nomesAlternativos: ['Santíssima Trindade, Pai, Filho e Espírito Santo'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Fátima', 'anjo', 'Eucaristia'], versao: tradicional('fatima-santissima-trindade.fatima', T.anjoTrindade, [FONTE_FATIMA], 'Ensinada pelo Anjo aos pastorinhos (1916). Adaptada para o português do Brasil.') },

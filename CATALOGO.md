@@ -18,8 +18,8 @@ Situação em 02/12/2026. Nenhum item tem aprovação eclesiástica, licença ou
 |---|---|---|---|---|
 | Terços e coroas | 3 | 3 | 3 | 9 |
 | Novenas | 0 (7 com acompanhamento de dias) | 7 | 12 | 19 |
-| Orações, ladainhas e hinos | 28 | 9 | 5 | 42 |
-| **Total** | **31** | **19** | **20** | **70** |
+| Orações, ladainhas e hinos | 25 | 12 | 5 | 42 |
+| **Total** | **28** | **22** | **20** | **70** |
 
 Aparecem no app: 50 itens (rezáveis + ler na fonte).
 
@@ -76,33 +76,35 @@ Caminhos para ter uma novena offline: pedir autorização por escrito (A12: fale
 
 ## Orações, ladainhas e hinos
 
-**Rezáveis (28):** Sinal da Cruz, Pai-Nosso, Ave-Maria, Glória ao Pai, Credo dos Apóstolos, Ato de Fé,
+**Rezáveis (25):** Sinal da Cruz, Pai-Nosso, Ave-Maria, Glória ao Pai, Credo dos Apóstolos, Ato de Fé,
 Ato de Esperança, Ato de Caridade, Ato de Contrição (fórmula breve), Salve-Rainha, Angelus,
 Rainha do Céu (Regina Caeli), Lembrai-vos, À Vossa Proteção (Sub tuum), Vinde, Espírito Santo,
-Alma de Cristo, Comunhão espiritual (Santo Afonso), Santo Anjo do Senhor, Oração a São Miguel (Leão XIII),
-Oração a São José ("A vós, São José", Leão XIII), Descanso eterno, Oferecimento do dia (Apostolado da Oração),
-Bênção antes das refeições, Ação de graças depois das refeições, e quatro de Fátima: "Meu Deus, eu creio",
+Comunhão espiritual (Santo Afonso), Santo Anjo do Senhor, Oração a São Miguel (Leão XIII),
+Oração a São José ("A vós, São José", Leão XIII), Descanso eterno, Oferecimento do dia (Apostolado da Oração)
+e quatro de Fátima: "Meu Deus, eu creio",
 oração à Santíssima Trindade, oferecimento dos sacrifícios e jaculatória.
 
-Onde há várias fórmulas (atos, ato de contrição, comunhão espiritual, oferecimento, refeições, Santo Anjo),
+Onde há várias fórmulas (atos, ato de contrição, comunhão espiritual, oferecimento, Santo Anjo),
 o catálogo registra qual foi escolhida.
 
 **As seis orações que estavam sem fonte pt-BR** (pesquisa de 02/12/2026; nenhuma coincidia palavra por palavra):
 
 | Oração | Fonte mais próxima | Situação no app |
 |---|---|---|
-| Alma de Cristo | Opus Dei, Livro de Orações (seção 197) e A12 | Redação do app mistura variantes ("Do inimigo maligno" + "por todos os séculos"). **Escolher uma na revisão** |
+| Alma de Cristo | **Fonte pt-BR identificada:** Opus Dei, Livro de Orações, subseção "Aspirações ao Santíssimo Redentor" — https://opusdei.org/pt-br/prayers/section/?section1=197&section2=37 (no PDF https://multimedia.opusdei.org/pdf/pt/oracoes.pdf, p. 55, "Invocações ao Santíssimo Redentor") | **Redação escolhida: Opus Dei.** "Ler na fonte" (redistribuição pendente). Revisão pastoral pendente |
 | Oração a São Miguel (Leão XIII) | Canção Nova, Blog da Redação | **Texto alinhado** à fonte (só pontuação e "nosso refúgio"). Opus Dei/Vatican News usam tradução nova, diferente |
 | Descanso eterno | Opus Dei, Livro de Orações (seção 198, "Preces") | **Texto alinhado** à fonte ("brilhe sobre eles") |
 | Oferecimento do dia | Nenhuma com esta redação. Apostolado da Oração Brasil publica outro texto oficial | **Mantida a forma tradicional** (decisão da Ana, 02/12/2026, D17). Falta registrar um livro impresso como fonte |
-| Bênção antes das refeições | Opus Dei (seção 198): "a nós e a estes dons que da vossa liberalidade recebemos" | Redação do app difere; escolher na revisão |
-| Ação de graças depois das refeições | Opus Dei (seção 198): "Deus onipotente… por todos os séculos dos séculos" | Redação do app difere; escolher na revisão |
+| Bênção antes das refeições | **Fonte pt-BR identificada:** Opus Dei, Livro de Orações, subseção "Preces", bênção dos alimentos — https://opusdei.org/pt-br/prayers/section/?section1=198 (no PDF, p. 77–78, "Benção dos alimentos") | **Redação escolhida: Opus Dei.** "Ler na fonte" (redistribuição pendente). Revisão pastoral pendente |
+| Ação de graças depois das refeições | **Fonte pt-BR identificada:** Opus Dei, Livro de Orações, subseção "Preces", ação de graças depois das refeições — https://opusdei.org/pt-br/prayers/section/?section1=198 (no PDF, p. 77–78) | **Redação escolhida: Opus Dei.** "Ler na fonte" (redistribuição pendente). Revisão pastoral pendente |
 
 Observação: as orações do Vatican News e o Compêndio no vatican.va estão em **pt-PT** ("Ámen", "Acto"); não servem de fonte pt-BR.
 
-**Ler na fonte (9), Livro de Orações do Opus Dei:** Credo Niceno-Constantinopolitano (seção 191),
+**Ler na fonte (12), Livro de Orações do Opus Dei:** Credo Niceno-Constantinopolitano (seção 191),
 Te Deum (192), Adoro te devote, Tantum ergo (dentro do Pange lingua) e Visita ao Santíssimo (193),
-Veni Creator e Sequência de Pentecostes (194), Magnificat e Ladainha de Nossa Senhora (195).
+Veni Creator e Sequência de Pentecostes (194), Magnificat e Ladainha de Nossa Senhora (195),
+Alma de Cristo (197, Aspirações ao Santíssimo Redentor), Bênção antes das refeições e Ação de graças depois das refeições (198, Preces).
+As três últimas: redação escolhida em 02/12/2026; os ids de devoção não mudaram (favoritos continuam); as versões ganharam ids novos (*.opusdei).
 
 **Inventário (5):** Ação de graças depois da Comunhão, Ladainha de São José (só há a carta de 2021 com
 as invocações novas), Ladainha do Preciosíssimo Sangue (Inde a primis não traz o texto), Oração da manhã,

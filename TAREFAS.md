@@ -58,7 +58,8 @@ Pedido da Ana em 02/12/2026: o terço do oratório abre a aba Rezar, com terço 
 - [ ] Revisão dos textos por padre/teólogo (todos em "revisão pendente").
 - [ ] Decidir sobre o Supabase (D14) e buscar fontes para os 20 itens do inventário.
 - [x] Oferecimento do dia: manter a forma tradicional (D17).
-- [ ] Escolher a redação de Alma de Cristo e das orações das refeições (CATALOGO.md).
+- [x] Alma de Cristo e orações das refeições: redação do Opus Dei, em "Ler na fonte" (D18).
+- [ ] Pedir ao Opus Dei autorização para reproduzir essas três (redaccion@opusdei.org), se quiser o texto offline.
 - [ ] Registrar um livro impresso como fonte do Oferecimento do dia.
 - [ ] Pedir permissão por escrito se quiser uma novena com texto offline (D16).
 

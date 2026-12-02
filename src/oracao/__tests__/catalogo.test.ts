@@ -113,6 +113,26 @@ describe('catálogo editorial', () => {
     expect(ids('novena sao jose')[0]).toBe('novena-sao-jose');
   });
 
+  it('Alma de Cristo e orações das refeições: mesmos ids de devoção (favoritos), redação do Opus Dei em "Ler na fonte", revisão pendente', () => {
+    const esperado: Record<string, string> = {
+      'alma-de-cristo': 'https://opusdei.org/pt-br/prayers/section/?section1=197&section2=37',
+      'bencao-mesa': 'https://opusdei.org/pt-br/prayers/section/?section1=198',
+      'gracas-mesa': 'https://opusdei.org/pt-br/prayers/section/?section1=198',
+    };
+    for (const [id, url] of Object.entries(esperado)) {
+      const d = devocaoPorId(id);
+      expect(d).toBeDefined(); // favoritos salvos com este id continuam valendo
+      expect(VISIVEIS).toContain(d);
+      const v = versaoEmUso(d!)!;
+      expect(v.disponibilidade).toBe('fonte-externa');
+      expect(v.urlLeitura).toBe(url);
+      expect(v.texto).toBeUndefined();
+      expect(v.estadoEditorial).toBe('revisao-pendente');
+      expect(v.fontes.some((f) => f.instituicao.startsWith('Opus Dei') && f.papel === 'roteiro')).toBe(true);
+    }
+    expect(filtrar(VISIVEIS, { favoritos: new Set(['alma-de-cristo', 'bencao-mesa', 'gracas-mesa']) })).toHaveLength(3);
+  });
+
   it('nenhum texto declara aprovação eclesiástica, imprimatur ou parceria', () => {
     const tudo = JSON.stringify(CATALOGO);
     expect(tudo).not.toMatch(/imprimatur|nihil obstat|aprovad[oa] pela|parceri/i);
@@ -122,7 +142,7 @@ describe('catálogo editorial', () => {
     expect(contagem()).toEqual({
       terco: { rezavel: 3, 'fonte-externa': 3, inventario: 3 },
       novena: { rezavel: 0, 'fonte-externa': 7, inventario: 12 },
-      oracao: { rezavel: 28, 'fonte-externa': 9, inventario: 5 },
+      oracao: { rezavel: 25, 'fonte-externa': 12, inventario: 5 },
     });
   });
 });

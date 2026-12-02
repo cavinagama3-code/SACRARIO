@@ -66,13 +66,14 @@ especificação v0.3 (seções 5.2, 5.3, 5.7, S01, S02, S10) e no planejamento (
 | D15 | 02/12/2026 | Versão de teste Android por **EAS Build** (perfil preview, .apk, plano gratuito, conta Expo da Ana). Identificador provisório com.sacrario.app | Não há Android SDK no computador; o APK traz o código e funciona em modo avião. Trocar o identificador antes da loja implica um app novo |
 | D16 | 02/12/2026 | **Nenhuma novena com texto dentro do app.** Novena de São José passa a "Ler na fonte" (Rádio Canção Nova, nove dias) com acompanhamento de dias | Nenhuma fonte pesquisada (Canção Nova, A12, Opus Dei, Diocese de São José dos Campos) documenta permissão de redistribuição em app. Detalhes em CATALOGO.md |
 | D17 | 02/12/2026 | Oferecimento do dia: **mantida a forma tradicional** ("Divino Coração de Jesus…") em vez do texto atual do Apostolado da Oração Brasil | Decisão da Ana. Sem fonte online pt-BR com esta redação: registrar livro impresso na revisão |
+| D18 | 02/12/2026 | Alma de Cristo, Bênção antes das refeições e Ação de graças depois das refeições: **redação do Livro de Orações do Opus Dei**, em "Ler na fonte" (texto não copiado). Ids de devoção mantidos; versões novas *.opusdei | Decisão da Ana. A redação anterior do app não coincidia com nenhuma fonte pt-BR; a redistribuição da edição escolhida depende de autorização. Revisão pastoral continua pendente |
 | D8 | 02/12/2026 | **Oratório sem portas**: removidas as camadas das portas; moldura alargada (papel 280×360), filete dourado, halo e base de madeira | Decisão da Ana: entrar e já ver e tocar os objetos. As portas eram só decoração; não havia gesto, estado salvo nem oração da noite ligada a elas |
 
 ## Conteúdo e direitos (pendências)
 
 | Item | Situação |
 |---|---|
-| Textos devocionais | 28 orações e 3 roteiros de terço/coroa com fórmulas tradicionais, todos em **revisão pendente** (padre/teólogo). Procedência por versão em src/oracao/catalogo.ts e [CATALOGO.md](CATALOGO.md). Textos de Canção Nova, A12, Opus Dei e CFFB não são copiados |
+| Textos devocionais | 25 orações e 3 roteiros de terço/coroa com fórmulas tradicionais, todos em **revisão pendente** (padre/teólogo). Procedência por versão em src/oracao/catalogo.ts e [CATALOGO.md](CATALOGO.md). Textos de Canção Nova, A12, Opus Dei e CFFB não são copiados |
 | Novenas | Nenhum texto de novena no app; sete com "Ler na fonte" e acompanhamento de dias (inclui São José). Doze no inventário. Sem permissão documentada para texto offline (D16) |
 | Liturgia do dia | Sem fonte licenciada. A tela diz isso explicitamente |
 | Arte do oratório | Desenho provisório próprio (Views). Imagens dos três santos (Nossa Senhora, Aparecida, São José) a revisar com padre/teólogo antes de distribuir |
