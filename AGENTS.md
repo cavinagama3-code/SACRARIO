@@ -6,6 +6,7 @@ This is an Expo/React Native mobile application. Prioritize mobile-first pattern
 - Interface, comentários e documentação em pt-BR. A desenvolvedora trabalha sozinha: código simples e explicado.
 - Objeto → destino vem só de `src/navegacao/destinos.ts`. A cena e a lista precisam continuar usando esse registro.
 - Posições da cena ficam em `src/oratorio/layoutCena.ts`; os testes garantem alvos ≥ 48 dp.
+- O oratório **não tem portas** (decisão D8 em `ESCOPO_V1.md`), mesmo que a especificação v0.3 ou o planejamento as mencionem.
 - Não invente textos litúrgicos ou devocionais. Registre a procedência em `ESCOPO_V1.md`.
 - Rode `npm run verificar` antes de declarar uma tarefa concluída e atualize `PROGRESSO.md`.
 

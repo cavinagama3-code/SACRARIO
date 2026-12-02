@@ -13,7 +13,7 @@ Sem pontos, placares, contadores de dias perdidos ou mensagens de culpa.
 | Marco | Sprint | Entrega |
 |---|---|---|
 | A | 0–1 | Base executável, cena estática com terço, Bíblia e caderno tocáveis, lista equivalente, áreas Oratório, Oração, Plano, Configurações |
-| B | 2 | Cena em camadas, portas que abrem/fecham (com alternativa estática), 2–3 santos e cores, escolhas salvas (expo-sqlite) |
+| B | 2 | Cena em camadas (fundo, moldura, santo, objetos), resposta visual ao toque com alternativa estática, 2–3 santos e cores, escolhas salvas (expo-sqlite) |
 | C | 3 | Pequena seleção de orações com procedência, leitor com ajuste de fonte, "Rezar agora", terço guiado por texto com retomada |
 | D | 4 | Plano diário: itens, regra mínima, marcar o dia, histórico pela data civil local |
 | E | 5 | Versão Android instalável e teste com 3 a 5 pessoas |
@@ -29,7 +29,12 @@ alvos de toque ≥ 48 dp, reduzir movimento, nenhuma ação dependente só de co
 | Bíblia | Liturgia do dia (tela provisória até haver texto licenciado; **não inventar leituras**) |
 | Caderno | Plano do dia |
 | Santo de devoção | Nossa Senhora por padrão; decorativo no Marco A, escolha no Marco B |
-| Moldura, portas, brasão, flores, toalha | Só decoração |
+| Moldura, nicho, luz, brasão, flores, toalha, base | Só decoração |
+
+**O oratório não tem portas** (decisão D8). Ao abrir a tela, o santo, o terço, a Bíblia e o
+caderno já estão visíveis e tocáveis. Não há folhas laterais, dobradiças, puxadores, gesto de
+abrir/fechar nem "boa noite" ao fechar. Esta decisão substitui as menções a portas na
+especificação v0.3 (seções 5.2, 5.3, 5.7, S01, S02, S10) e no planejamento (sprint 2).
 
 ## Fica para depois do alpha (não criar tabelas, telas, integrações ou dependências agora)
 
@@ -51,6 +56,7 @@ alvos de toque ≥ 48 dp, reduzir movimento, nenhuma ação dependente só de co
 | D5 | 02/12/2026 | Lista sugerida por padrão com leitor de tela ou fonte ≥ 150% (v0.3, S12); a pessoa pode mudar | Acessibilidade |
 | D6 | 02/12/2026 | Saudação fixa "Que bom ter você aqui", sem nome nem hora | Ainda não há nome do usuário; tom acolhedor |
 | D7 | 02/12/2026 | Fontes do sistema (serifa nos títulos) | Cormorant/Plus Jakarta (OFL) entram com a arte definitiva |
+| D8 | 02/12/2026 | **Oratório sem portas**: removidas as camadas das portas; moldura alargada (papel 280×360), filete dourado, halo e base de madeira | Decisão da Ana: entrar e já ver e tocar os objetos. As portas eram só decoração; não havia gesto, estado salvo nem oração da noite ligada a elas |
 
 ## Conteúdo e direitos (pendências)
 

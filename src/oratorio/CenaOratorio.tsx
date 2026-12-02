@@ -1,7 +1,7 @@
 import { Pressable, StyleSheet, View } from 'react-native';
 import { destinoDoObjeto } from '@/navegacao/destinos';
 import { cores } from '@/tema/noite';
-import { Biblia, Brasao, Caderno, Flores, NossaSenhora, Porta, Terco } from './desenhos';
+import { Biblia, Brasao, Caderno, Flores, NossaSenhora, Terco } from './desenhos';
 import {
   areaDeToque,
   CENA,
@@ -42,20 +42,14 @@ export function CenaOratorio({ s, onTocarObjeto }: Props) {
         importantForAccessibility="no-hide-descendants"
         accessibilityElementsHidden
       >
-        <View style={[styles.abs, escalar(d.portaEsquerda, s)]}>
-          <Porta s={s} lado="esquerda" />
-        </View>
-        <View style={[styles.abs, escalar(d.portaDireita, s)]}>
-          <Porta s={s} lado="direita" />
-        </View>
         <View
           style={[
             styles.abs,
             escalar(d.moldura, s),
             {
               backgroundColor: cores.madeira,
-              borderTopLeftRadius: 90 * s,
-              borderTopRightRadius: 90 * s,
+              borderTopLeftRadius: 112 * s,
+              borderTopRightRadius: 112 * s,
               borderRadius: 6 * s,
               borderWidth: 3 * s,
               borderColor: cores.ouro,
@@ -65,11 +59,24 @@ export function CenaOratorio({ s, onTocarObjeto }: Props) {
         <View
           style={[
             styles.abs,
+            escalar(d.friso, s),
+            {
+              borderTopLeftRadius: 106 * s,
+              borderTopRightRadius: 106 * s,
+              borderRadius: 4 * s,
+              borderWidth: 1 * s,
+              borderColor: 'rgba(217, 180, 90, 0.55)',
+            },
+          ]}
+        />
+        <View
+          style={[
+            styles.abs,
             escalar(d.nicho, s),
             {
               backgroundColor: cores.nicho,
-              borderTopLeftRadius: 76 * s,
-              borderTopRightRadius: 76 * s,
+              borderTopLeftRadius: 90 * s,
+              borderTopRightRadius: 90 * s,
               borderWidth: 1.5 * s,
               borderColor: cores.madeiraEscura,
             },
@@ -79,7 +86,14 @@ export function CenaOratorio({ s, onTocarObjeto }: Props) {
           style={[
             styles.abs,
             escalar(d.luz, s),
-            { backgroundColor: cores.ouro, opacity: 0.13, borderRadius: 60 * s },
+            { backgroundColor: cores.ouro, opacity: 0.13, borderRadius: 64 * s },
+          ]}
+        />
+        <View
+          style={[
+            styles.abs,
+            escalar(d.luzInterna, s),
+            { backgroundColor: cores.ouro, opacity: 0.1, borderRadius: 44 * s },
           ]}
         />
         <View style={[styles.abs, escalar(d.brasao, s)]}>
@@ -118,6 +132,18 @@ export function CenaOratorio({ s, onTocarObjeto }: Props) {
               borderBottomColor: cores.ouro,
               borderBottomLeftRadius: 6 * s,
               borderBottomRightRadius: 6 * s,
+            },
+          ]}
+        />
+        <View
+          style={[
+            styles.abs,
+            escalar(d.base, s),
+            {
+              backgroundColor: cores.madeiraEscura,
+              borderRadius: 3 * s,
+              borderTopWidth: 2 * s,
+              borderTopColor: cores.ouro,
             },
           ]}
         />

@@ -100,39 +100,6 @@ export function Terco({ s }: Props) {
 
 // ---------- Decoração ----------
 
-export function Porta({ s, lado }: Props & { lado: 'esquerda' | 'direita' }) {
-  const esquerda = lado === 'esquerda';
-  return (
-    <View
-      style={{
-        flex: 1,
-        backgroundColor: cores.madeira,
-        borderWidth: 1.5 * s,
-        borderColor: cores.madeiraEscura,
-        borderTopLeftRadius: esquerda ? 20 * s : 2 * s,
-        borderTopRightRadius: esquerda ? 2 * s : 20 * s,
-        borderRadius: 2 * s,
-      }}
-    >
-      <View
-        style={peca(s, 5, 18, 16, 110, {
-          borderWidth: 1.2 * s,
-          borderColor: cores.madeiraEscura,
-          borderRadius: 3 * s,
-        })}
-      />
-      <View
-        style={peca(s, 5, 150, 16, 110, {
-          borderWidth: 1.2 * s,
-          borderColor: cores.madeiraEscura,
-          borderRadius: 3 * s,
-        })}
-      />
-      <View style={circulo(s, esquerda ? 22 : 4, 142, 4, cores.ouro)} />
-    </View>
-  );
-}
-
 export function Brasao({ s }: Props) {
   return (
     <View style={{ flex: 1, backgroundColor: cores.ouro, borderRadius: 12 * s }}>

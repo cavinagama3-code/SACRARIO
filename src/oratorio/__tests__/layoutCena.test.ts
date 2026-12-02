@@ -1,6 +1,7 @@
 import {
   areaDeToque,
   CENA,
+  DECORACAO,
   escalaDaCena,
   LARGURA_MAXIMA_CENA,
   LARGURA_MINIMA_CENA,
@@ -45,6 +46,36 @@ describe('layout da cena do oratório', () => {
       expect(t.x).toBeLessThan(d.x);
       expect(t.x + t.largura).toBeGreaterThan(d.x + d.largura);
     }
+  });
+
+  it('toda a decoração cabe na cena (nada é cortado em telas estreitas)', () => {
+    for (const r of Object.values(DECORACAO)) {
+      expect(r.x).toBeGreaterThanOrEqual(0);
+      expect(r.y).toBeGreaterThanOrEqual(0);
+      expect(r.x + r.largura).toBeLessThanOrEqual(CENA.largura);
+      expect(r.y + r.altura).toBeLessThanOrEqual(CENA.altura);
+    }
+  });
+
+  it('os objetos tocáveis ficam dentro da moldura do oratório', () => {
+    const m = DECORACAO.moldura;
+    for (const objeto of ORDEM_OBJETOS) {
+      const t = areaDeToque(objeto);
+      expect(t.x).toBeGreaterThanOrEqual(m.x);
+      expect(t.x + t.largura).toBeLessThanOrEqual(m.x + m.largura);
+    }
+  });
+
+  it('o oratório não tem portas (decisão de 02/12/2026)', () => {
+    const nomes = Object.keys(DECORACAO).join(' ').toLowerCase();
+    expect(nomes).not.toMatch(/porta|dobradi|puxador/);
+  });
+
+  it('a cena fica centrada: Bíblia e caderno estão à mesma distância das bordas', () => {
+    const esquerda = OBJETOS.biblia.x;
+    const direita = CENA.largura - (OBJETOS.caderno.x + OBJETOS.caderno.largura);
+    expect(esquerda).toBe(direita);
+    expect(OBJETOS.terco.x + OBJETOS.terco.largura / 2).toBe(CENA.largura / 2);
   });
 
   it('a ordem de foco segue a leitura: de cima para baixo, da esquerda para a direita', () => {

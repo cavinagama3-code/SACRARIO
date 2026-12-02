@@ -11,7 +11,8 @@ Critérios de aceite:
 - [x] Voltar ao oratório (botão na tela, seta do cabeçalho, voltar do sistema).
 - [x] Lista acessível leva aos mesmos destinos (mesmo registro de rotas).
 - [x] Áreas Oratório, Oração, Plano e Configurações acessíveis pelas abas.
-- [ ] **Aceite no Android da Ana**: abrir, reconhecer e tocar os três objetos, voltar, repetir pela lista.
+- [x] Oratório sem portas (D8): ao abrir, santo e objetos já visíveis; só os três objetos recebem toque.
+- [ ] **Aceite no Android da Ana** (com a composição sem portas): abrir, reconhecer e tocar os três objetos, voltar, repetir pela lista.
 - [ ] Conferir com TalkBack ligado e com fonte grande no aparelho.
 
 ## Próximo: Marco B — Oratório pessoal (sprint 2)
@@ -28,5 +29,8 @@ Demais tarefas do Marco B, em ordem:
 
 - B2: salvar também o modo cena/lista (hoje fica só na memória).
 - B3: 2–3 cores (madeira/toalha) salvas.
-- B4: portas que abrem e fecham por toque, com movimento simples e versão estática quando "reduzir movimento" estiver ligado.
-- B5: separar fundo, portas, santo e objetos em camadas substituíveis.
+- B4: resposta visual simples ao tocar nos objetos, com versão estática quando "reduzir movimento" estiver ligado.
+- B5: separar fundo, moldura, santo e objetos em camadas substituíveis.
+
+Retirado do backlog (D8, 02/12/2026): portas que abrem e fecham, "boa noite" ao fechar as portas.
+Nenhum dado de portas foi salvo em versão alguma, então a persistência do Marco B não precisa migrar nada disso.
