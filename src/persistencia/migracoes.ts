@@ -14,6 +14,15 @@ export const MIGRACOES: readonly Migracao[] = [
     descricao: 'Preferências do oratório em chave e valor (santo de devoção, e depois cor e modo de exibição)',
     sql: 'CREATE TABLE IF NOT EXISTS preferencias (chave TEXT PRIMARY KEY NOT NULL, valor TEXT NOT NULL);',
   },
+  {
+    versao: 2,
+    descricao:
+      'Estado pessoal da aba Rezar (sessões de terço, progresso de novenas, favoritos), em JSON por chave. ' +
+      'Fica só no aparelho; a tabela preferencias não muda.',
+    sql:
+      'CREATE TABLE IF NOT EXISTS estado_oracao (' +
+      'chave TEXT PRIMARY KEY NOT NULL, valor TEXT NOT NULL, atualizado_em TEXT NOT NULL);',
+  },
 ];
 
 /** O mínimo que o executor de migrações precisa do banco. Facilita testar sem SQLite. */

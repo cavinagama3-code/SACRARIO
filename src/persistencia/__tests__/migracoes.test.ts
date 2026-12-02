@@ -15,7 +15,8 @@ function bancoFalso(versaoInicial = 0) {
   return { banco, estado };
 }
 
-const v2: Migracao = { versao: 2, descricao: 'teste', sql: 'ALTER TABLE preferencias ADD COLUMN x TEXT;' };
+/** Uma migração futura de mentira, logo depois da última do app. */
+const proxima: Migracao = { versao: MIGRACOES.length + 1, descricao: 'teste', sql: 'ALTER TABLE preferencias ADD COLUMN x TEXT;' };
 
 describe('migrações', () => {
   it('as migrações do app estão em sequência 1, 2, 3...', () => {
@@ -39,8 +40,8 @@ describe('migrações', () => {
   it('atualização do app: aplica só a versão nova e preserva os dados existentes', async () => {
     const { banco, estado } = bancoFalso(1);
     estado.dados.set('santo', 'aparecida');
-    expect(await migrar(banco, [...MIGRACOES, v2])).toEqual([2]);
-    expect(estado.executado).toEqual([v2.sql]);
+    expect(await migrar(banco, [...MIGRACOES, proxima])).toEqual(MIGRACOES.slice(1).map((m) => m.versao).concat(proxima.versao));
+    expect(estado.executado).toEqual([...MIGRACOES.slice(1).map((m) => m.sql), proxima.sql]);
     expect(estado.dados.get('santo')).toBe('aparecida');
   });
 
@@ -51,7 +52,15 @@ describe('migrações', () => {
   });
 
   it('recusa migrações fora de ordem ou com buraco', () => {
-    expect(() => validarSequencia([v2])).toThrow(/esperava versão 1/);
+    expect(() => validarSequencia([proxima])).toThrow(/esperava versão 1/);
+  });
+
+  it('versão 2: quem já tinha o santo salvo (versão 1) ganha a tabela da aba Rezar sem perder nada', async () => {
+    const { banco, estado } = bancoFalso(1);
+    estado.dados.set('santo', 'sao-jose');
+    expect(await migrar(banco)).toEqual([2]);
+    expect(estado.executado[0]).toMatch(/CREATE TABLE IF NOT EXISTS estado_oracao/);
+    expect(estado.dados.get('santo')).toBe('sao-jose');
   });
 
   it('a versão 1 cria a tabela de preferências sem apagar dados (IF NOT EXISTS, sem DROP)', () => {

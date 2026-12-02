@@ -13,7 +13,8 @@ function arquivoDaRota(rota: string): string | undefined {
 
 describe('destinos do oratório', () => {
   it('terço, Bíblia e caderno abrem os destinos combinados', () => {
-    expect(destinoDoObjeto('terco').titulo).toBe('Terço guiado');
+    expect(destinoDoObjeto('terco').titulo).toBe('Rezar');
+    expect(destinoDoObjeto('terco').rota).toBe('/oracao');
     expect(destinoDoObjeto('biblia').titulo).toBe('Liturgia do dia');
     expect(destinoDoObjeto('caderno').titulo).toBe('Plano do dia');
   });

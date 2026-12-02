@@ -2,7 +2,7 @@ import { Tabs } from 'expo-router';
 import { Text } from 'react-native';
 import { cores, fonteSerifa } from '@/tema/noite';
 
-/** As quatro áreas do alpha. Abas só com texto, sem ícones, por enquanto. */
+/** As quatro áreas do alpha (Oratório, Rezar, Plano, Configurações). Abas só com texto, sem ícones, por enquanto. */
 export default function LayoutAbas() {
   return (
     <Tabs
@@ -25,7 +25,7 @@ export default function LayoutAbas() {
       }}
     >
       <Tabs.Screen name="index" options={{ title: 'Oratório', headerShown: false }} />
-      <Tabs.Screen name="oracao" options={{ title: 'Oração' }} />
+      <Tabs.Screen name="oracao" options={{ title: 'Rezar' }} />
       <Tabs.Screen name="plano" options={{ title: 'Plano', headerTitle: 'Plano do dia' }} />
       <Tabs.Screen
         name="configuracoes"

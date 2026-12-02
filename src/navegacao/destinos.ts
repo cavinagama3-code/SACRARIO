@@ -2,7 +2,7 @@ import type { ObjetoTocavel } from '@/oratorio/layoutCena';
 
 /**
  * Registro único dos destinos do oratório.
- * A cena ilustrada, a lista acessível e a aba Oração leem daqui,
+ * A cena ilustrada e a lista acessível leem daqui (o terço abre a aba Rezar),
  * então todas levam exatamente às mesmas rotas.
  */
 export type DestinoId = 'terco' | 'liturgia' | 'plano';
@@ -13,7 +13,7 @@ export type Destino = {
   /** Frase curta usada na lista e como dica do leitor de tela. */
   descricao: string;
   /** Caminho no Expo Router (arquivo correspondente em src/app). */
-  rota: '/terco' | '/liturgia' | '/plano';
+  rota: '/oracao' | '/liturgia' | '/plano';
   objeto: ObjetoTocavel;
   /** Nome do objeto como a pessoa o reconhece na cena. */
   nomeDoObjeto: string;
@@ -22,9 +22,9 @@ export type Destino = {
 export const DESTINOS: Readonly<Record<DestinoId, Destino>> = {
   terco: {
     id: 'terco',
-    titulo: 'Terço guiado',
-    descricao: 'Rezar o terço, conta por conta',
-    rota: '/terco',
+    titulo: 'Rezar',
+    descricao: 'Terço de hoje, novenas e orações',
+    rota: '/oracao',
     objeto: 'terco',
     nomeDoObjeto: 'Terço',
   },

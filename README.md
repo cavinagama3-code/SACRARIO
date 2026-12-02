@@ -1,7 +1,7 @@
 # Sacrário (nome provisório)
 
 Aplicativo católico de oração pessoal, em português do Brasil. A tela inicial é um pequeno
-oratório de madeira: o **terço** abre o Terço guiado, a **Bíblia** abre a Liturgia do dia e o
+oratório de madeira: o **terço** abre a aba **Rezar** (terço de hoje, novenas e orações), a **Bíblia** abre a Liturgia do dia e o
 **caderno** abre o Plano do dia. Tudo também está acessível em uma **lista**.
 
 React Native + Expo SDK 58 + TypeScript (estrito) + Expo Router. Android primeiro.
@@ -9,6 +9,7 @@ React Native + Expo SDK 58 + TypeScript (estrito) + Expo Router. Android primeir
 - O que entra no alpha: [ESCOPO_V1.md](ESCOPO_V1.md)
 - Marco atual e critérios de aceite: [TAREFAS.md](TAREFAS.md)
 - Último resultado verificado e próximo passo: [PROGRESSO.md](PROGRESSO.md)
+- Inventário de orações, fontes e direitos: [CATALOGO.md](CATALOGO.md)
 
 ## Pré-requisitos
 
@@ -48,9 +49,11 @@ Para instalar pacotes, use sempre `npx expo install <pacote>`, que escolhe a ver
 ```
 src/
   app/                 rotas do Expo Router (cada arquivo é uma tela)
-    _layout.tsx        pilha raiz: abas + telas de oração (terço, liturgia)
-    (abas)/            Oratório (index), Oração, Plano, Configurações
-    terco.tsx, liturgia.tsx
+    _layout.tsx        pilha raiz: abas + telas por cima (rezando, devocao, liturgia)
+    (abas)/            Oratório (index), Rezar (oracao.tsx), Plano, Configurações
+    rezando/[id].tsx   terço/coroa passo a passo, salva a cada passo
+    devocao/[id].tsx   oração, novena, "Ler na fonte" e procedência
+    liturgia.tsx
   oratorio/
     layoutCena.ts      geometria da cena: posição de cada objeto e sua área de toque
     CenaOratorio.tsx   desenha a cena e os botões dos objetos
@@ -61,6 +64,8 @@ src/
   persistencia/
     migracoes.ts       migrações versionadas do SQLite (nunca edite uma já publicada)
     armazenamento.ts   SQLite no aparelho (.web.ts: localStorage só para o navegador)
+  oracao/              aba Rezar: catálogo (catalogo.ts), mistérios, roteiros, sessão,
+                       novena, busca, data civil; estado pessoal em OracaoContext
   preferencias/        santo salvo; modo cena/lista (ainda em memória)
   tema/noite.ts        cores e tamanhos do tema Noite
   componentes/         botões, lista e tela provisória
