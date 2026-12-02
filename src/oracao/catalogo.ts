@@ -145,9 +145,10 @@ const T = {
     'Santo Anjo do Senhor, meu zeloso guardador, se a ti me confiou a piedade divina, ' +
     'sempre me rege, me guarda, me governa e me ilumina. Amém.',
   saoMiguel:
-    'São Miguel Arcanjo, defendei-nos no combate; sede o nosso refúgio contra as maldades e ciladas do ' +
-    'demônio. Ordene-lhe Deus, instantemente o pedimos; e vós, príncipe da milícia celeste, pela virtude ' +
-    'divina, precipitai no inferno a Satanás e aos outros espíritos malignos, que andam pelo mundo para ' +
+    // Alinhado ao Blog da Redação da Canção Nova (pontuação e "a satanás" como na fonte).
+    'São Miguel Arcanjo, defendei-nos no combate, sede nosso refúgio contra as maldades e ciladas do ' +
+    'demônio. Ordene-lhe Deus, instantemente o pedimos, e vós, príncipe da milícia celeste, pela virtude ' +
+    'divina, precipitai no inferno a satanás e aos outros espíritos malignos, que andam pelo mundo para ' +
     'perder as almas. Amém.',
   saoJose:
     'A vós, São José, recorremos em nossa tribulação e, depois de ter implorado o auxílio de vossa ' +
@@ -163,7 +164,8 @@ const T = {
     'a fim de que, a vosso exemplo e sustentados com o vosso auxílio, possamos viver virtuosamente, ' +
     'piedosamente morrer e obter no céu a eterna bem-aventurança. Amém.',
   descansoEterno:
-    'Dai-lhes, Senhor, o descanso eterno,\n— e brilhe para eles a vossa luz.\nDescansem em paz.\n— Amém.',
+    // Alinhado ao Livro de Orações do Opus Dei (seção "Preces").
+    'Dai-lhes, Senhor, o descanso eterno.\n— E brilhe sobre eles a vossa luz.\nDescansem em paz.\n— Amém.',
   oferecimentoDia:
     'Divino Coração de Jesus, eu vos ofereço, por meio do Coração Imaculado de Maria, as orações, obras e ' +
     'sofrimentos deste dia, em reparação das ofensas por que sois ofendido e por todas as intenções pelas ' +
@@ -365,8 +367,8 @@ export const CATALOGO: readonly Devocao[] = [
       externa(
         'novena-santa-teresinha.a12',
         'https://a12.com/redacaoa12/oracoes/reze-a-novena-das-rosas-de-santa-terezinha-do-menino-jesus',
-        [f(A12, 'https://a12.com/redacaoa12/oracoes/reze-a-novena-das-rosas-de-santa-terezinha-do-menino-jesus', 'roteiro', 'pt-BR')],
-        undefined,
+        [f(A12, 'https://a12.com/redacaoa12/oracoes/reze-a-novena-das-rosas-de-santa-terezinha-do-menino-jesus', 'roteiro', 'pt-BR', 'Crédito da página: Santuário Santa Terezinha')],
+        'Política de direitos do A12 (versão de 16/10/2024): só permite replicar em site, com crédito; outro meio exige autorização por escrito.',
         NOVE_DIAS('A mesma oração em todos os dias; muda a intenção de cada dia (texto e intenções na fonte).'),
       ),
     ],
@@ -384,8 +386,9 @@ export const CATALOGO: readonly Devocao[] = [
       externa(
         'novena-natal-santo-afonso.a12',
         'https://a12.com/redentoristas/novena-de-natal-de-santo-afonso',
-        [f(A12, 'https://a12.com/redentoristas/novena-de-natal-de-santo-afonso', 'roteiro', 'pt-BR', 'Publicada pelos Redentoristas')],
-        undefined,
+        [f(A12, 'https://a12.com/redentoristas/novena-de-natal-de-santo-afonso', 'roteiro', 'pt-BR', 'Publicada pelos Redentoristas; tradução sem tradutor nem data')],
+        'Original de 1758 em domínio público, mas a tradução da página não tem tradutor nem data. ' +
+          'Política de direitos do A12 (versão de 16/10/2024): só permite replicar em site, com crédito; outro meio exige autorização por escrito.',
         NOVE_DIAS('Uma meditação própria para cada dia, na ordem da fonte.'),
         'Texto de Santo Afonso (1758), tradução publicada pelos Redentoristas',
       ),
@@ -405,7 +408,8 @@ export const CATALOGO: readonly Devocao[] = [
         'novena-trabalho.opusdei',
         'https://opusdei.org/pt-br/article/novena-do-trabalho/',
         [f(OPUS_ART, 'https://opusdei.org/pt-br/article/novena-do-trabalho/', 'roteiro', 'pt-BR')],
-        'A fonte sugere também a forma de um dia por semana.',
+        'A fonte sugere também a forma de um dia por semana. ' +
+          'Aviso legal do Opus Dei (opusdei.org/pt-br/legal): reprodução só com autorização expressa dos titulares.',
         NOVE_DIAS('Uma meditação própria por dia, com os títulos da fonte.', [
           'Trabalho, caminho de santidade',
           'Trabalhar por amor a Deus',
@@ -434,7 +438,7 @@ export const CATALOGO: readonly Devocao[] = [
         'novena-familia.opusdei',
         'https://opusdei.org/pt-br/article/novena-da-familia/',
         [f(OPUS_ART, 'https://opusdei.org/pt-br/article/novena-da-familia/', 'roteiro', 'pt-BR', 'Texto integral no PDF da página')],
-        undefined,
+        'Aviso legal do Opus Dei (opusdei.org/pt-br/legal): reprodução só com autorização expressa dos titulares.',
         NOVE_DIAS('Formato da fonte (PDF).'),
       ),
     ],
@@ -453,7 +457,7 @@ export const CATALOGO: readonly Devocao[] = [
         'novena-enfermos.opusdei',
         'https://opusdei.org/pt-br/article/novena-dos-enfermos/',
         [f(OPUS_ART, 'https://opusdei.org/pt-br/article/novena-dos-enfermos/', 'roteiro', 'pt-BR', 'Texto integral no PDF da página')],
-        undefined,
+        'Aviso legal do Opus Dei (opusdei.org/pt-br/legal): reprodução só com autorização expressa dos titulares.',
         NOVE_DIAS('Formato da fonte (PDF).'),
       ),
     ],
@@ -471,16 +475,38 @@ export const CATALOGO: readonly Devocao[] = [
       externa(
         'novena-guadalupe-ortiz.opusdei',
         'https://opusdei.org/pt-br/article/novena-guadalupe-ortiz-de-landazuri/',
-        [f(OPUS_ART, 'https://opusdei.org/pt-br/article/novena-guadalupe-ortiz-de-landazuri/', 'roteiro', 'pt-BR', 'Texto integral no PDF da página; "oração para devoção privada"')],
-        undefined,
+        [f(OPUS_ART, 'https://opusdei.org/pt-br/article/novena-guadalupe-ortiz-de-landazuri/', 'roteiro', 'pt-BR', 'Texto integral no PDF da página; "oração para devoção privada"; composta pelo pe. Francisco Faus')],
+        'Aviso legal do Opus Dei (opusdei.org/pt-br/legal): reprodução só com autorização expressa dos titulares.',
         NOVE_DIAS('Formato da fonte (PDF).'),
+      ),
+    ],
+  },
+  {
+    id: 'novena-sao-jose',
+    titulo: 'Novena de São José',
+    nomesAlternativos: ['Novena a São José'],
+    categoria: 'novena',
+    tipo: 'novena',
+    intencoes: ['familia'],
+    etiquetas: ['São José', 'pai nutrício'],
+    resumo: 'Nove dias completos publicados pela Canção Nova. Texto na fonte; o app guarda os dias concluídos.',
+    versoes: [
+      externa(
+        'novena-sao-jose.radio-cancaonova',
+        'https://radio.cancaonova.com/sao-jose-dos-campos/novena-de-sao-jose/',
+        [
+          f(CN, 'https://radio.cancaonova.com/sao-jose-dos-campos/novena-de-sao-jose/', 'roteiro', 'pt-BR', 'Nove dias na página; sem autor ou tradutor indicado'),
+          f(A12, 'https://www.a12.com/santuario/noticias/adquira-o-seu-ebook-e-livreto-da-novena-de-sao-jose-do-santuario-de-aparecida', 'existencia', 'pt-BR', 'Edição do Santuário só em e-book pago'),
+        ],
+        'Pesquisa de 02/12/2026: nenhuma edição completa em pt-BR com permissão documentada de redistribuição. ' +
+          'Canção Nova: "todos os direitos reservados"; A12: e-book pago; Diocese de São José dos Campos (PDF 2021): sem licença.',
+        NOVE_DIAS('Uma meditação própria por dia, com tema de São José (texto na fonte).'),
       ),
     ],
   },
   ...[
     ['novena-sao-sebastiao', 'Novena de São Sebastião', 'https://a12.com/redacaoa12/oracoes/inicie-o-ano-com-fe-reze-a-novena-de-sao-sebastiao', 'Página de divulgação; não traz os nove dias.'],
     ['novena-nossa-senhora-lourdes', 'Novena de Nossa Senhora de Lourdes', 'https://a12.com/jornalsantuario/conheca-a-historia-de-nossa-senhora-de-lourdes', 'Página da novena fora do ar (404); só a história da devoção.'],
-    ['novena-sao-jose', 'Novena de São José', 'https://a12.com/santuario/noticias/devocionario-de-sao-jose-um-convite-a-oracao-ao-protetor-das-familias', 'Página da novena fora do ar (404); só notícia do devocionário.'],
     ['novena-santo-expedito', 'Novena de Santo Expedito', 'https://www.editorasantuario.com.br/novena-de-santo-expedito', 'Só livreto à venda.'],
     ['novena-pentecostes', 'Novena de Pentecostes', 'https://www.editorasantuario.com.br/catalogsearch/result/?q=novena+de+pentecostes', 'Nenhum resultado com o texto.'],
     ['novena-santo-antonio', 'Novena de Santo Antônio de Pádua', 'https://www.editorasantuario.com.br/novena-de-santo-antonio', 'Só livreto à venda.'],
@@ -591,7 +617,10 @@ function oracoesSimples(): Devocao[] {
     { id: 'veni-creator', titulo: 'Veni Creator Spiritus', nomesAlternativos: ['Vinde, Espírito Criador', 'Veni Creator'], tipo: 'hino', intencoes: [], etiquetas: ['Espírito Santo', 'Pentecostes'], resumo: 'Hino. Texto integral no Livro de Orações do Opus Dei.', versao: externa('veni-creator.opusdei', URL_OPUS(194), [opus(194)]) },
     { id: 'veni-sancte-spiritus', titulo: 'Sequência de Pentecostes', nomesAlternativos: ['Veni Sancte Spiritus', 'Vinde, ó Santo Espírito'], tipo: 'hino', intencoes: [], etiquetas: ['Espírito Santo', 'Pentecostes'], resumo: 'Sequência. Texto integral no Livro de Orações do Opus Dei.', versao: externa('veni-sancte-spiritus.opusdei', URL_OPUS(194), [opus(194)]) },
     // Eucarísticas e de louvor
-    { id: 'alma-de-cristo', titulo: 'Alma de Cristo', nomesAlternativos: ['Anima Christi'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'comunhão'], versao: tradicional('alma-de-cristo.tradicional', T.almaDeCristo, [], 'Oração tradicional (séc. XIV). Fonte em pt-BR a registrar na revisão.') },
+    { id: 'alma-de-cristo', titulo: 'Alma de Cristo', nomesAlternativos: ['Anima Christi'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'comunhão'], versao: tradicional('alma-de-cristo.tradicional', T.almaDeCristo, [
+      f(OPUS, 'https://opusdei.org/pt-br/prayers/section/?section1=197&section2=37', 'existencia', 'pt-BR', 'Mais próxima, não idêntica: "Dentro das vossas chagas", "Do espírito maligno", "para que vos louve com os vossos santos"'),
+      f(A12, 'https://www.a12.com/redacaoa12/oracoes/oracao-alma-de-cristo-encontro-com-jesus-eucaristico', 'existencia', 'pt-BR', 'Variante corrente no Brasil; termina "pelos séculos dos séculos"'),
+    ], 'Oração tradicional (séc. XIV). A redação do app não coincide com nenhuma fonte institucional pt-BR (mistura variantes): escolher uma na revisão.') },
     { id: 'comunhao-espiritual', titulo: 'Comunhão espiritual', nomesAlternativos: ['Oração da comunhão espiritual', 'Santo Afonso'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'Santíssimo'], versao: tradicional('comunhao-espiritual.santo-afonso', T.comunhaoEspiritual, [opus(193, 'Conferência')], 'Fórmula atribuída a Santo Afonso de Ligório; há outras.') },
     { id: 'adoro-te-devote', titulo: 'Adoro te devote', nomesAlternativos: ['Adoro-te devotamente', 'São Tomás de Aquino'], tipo: 'hino', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'Santíssimo'], resumo: 'Hino. Texto integral no Livro de Orações do Opus Dei.', versao: externa('adoro-te-devote.opusdei', URL_OPUS(193), [opus(193)]) },
     { id: 'tantum-ergo', titulo: 'Tantum Ergo', nomesAlternativos: ['Tão sublime sacramento', 'Pange lingua'], tipo: 'hino', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'bênção do Santíssimo'], resumo: 'Últimas estrofes do hino Pange lingua, no Livro de Orações do Opus Dei.', versao: externa('tantum-ergo.opusdei', URL_OPUS(193), [opus(193, 'Dentro do "Pange, língua"')]) },
@@ -599,13 +628,24 @@ function oracoesSimples(): Devocao[] {
     { id: 'visita-santissimo', titulo: 'Visita ao Santíssimo Sacramento', nomesAlternativos: ['Visita ao Santíssimo'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Eucaristia', 'Santíssimo'], resumo: 'Texto integral no Livro de Orações do Opus Dei.', versao: externa('visita-santissimo.opusdei', URL_OPUS(193), [opus(193)]) },
     // Proteção e intercessão
     { id: 'santo-anjo', titulo: 'Santo Anjo do Senhor', nomesAlternativos: ['Anjo da Guarda', 'Oração ao anjo da guarda'], tipo: 'oracao', intencoes: [], etiquetas: ['anjos', 'crianças'], versao: tradicional('santo-anjo.tradicional', T.santoAnjo, [f(OPUS, URL_OPUS(191), 'existencia', 'pt-BR', 'O livro traz outra fórmula ("Ao Anjo da Guarda"); o app usa a mais rezada no Brasil')]) },
-    { id: 'oracao-sao-miguel', titulo: 'Oração a São Miguel Arcanjo', nomesAlternativos: ['São Miguel Arcanjo, defendei-nos', 'Leão XIII'], tipo: 'oracao', intencoes: [], etiquetas: ['anjos', 'proteção'], versao: tradicional('oracao-sao-miguel.leao-xiii', T.saoMiguel, [], 'Fórmula breve do Papa Leão XIII (1886). Fonte em pt-BR a registrar na revisão.') },
+    { id: 'oracao-sao-miguel', titulo: 'Oração a São Miguel Arcanjo', nomesAlternativos: ['São Miguel Arcanjo, defendei-nos', 'Leão XIII'], tipo: 'oracao', intencoes: [], etiquetas: ['anjos', 'proteção'], versao: tradicional('oracao-sao-miguel.cancaonova', T.saoMiguel, [
+      f(CN, 'https://blog.cancaonova.com/redacao/sao-miguel-arcanjo-defendei-nos-no-combate/', 'roteiro', 'pt-BR', 'Redação tradicional; texto do app alinhado a esta página'),
+      f(OPUS_ART, 'https://opusdei.org/pt-br/article/terco-intencao-outubro-papa-francisco-sao-miguel-sub-tuum/', 'existencia', 'pt-BR', 'Tradução mais nova, diferente ("Que Deus manifeste o seu poder sobre ele")'),
+    ], 'Fórmula breve do Papa Leão XIII (1886), na tradução tradicional usada no Brasil.') },
     { id: 'oracao-sao-jose', titulo: 'Oração a São José', nomesAlternativos: ['A vós, São José', 'Leão XIII'], tipo: 'oracao', intencoes: ['familia'], etiquetas: ['São José', 'proteção'], versao: tradicional('oracao-sao-jose.leao-xiii', T.saoJose, [f(SANTA_SE, 'https://www.vatican.va/content/dam/wss/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20210501_invocazioni-san-giuseppe_po.html', 'existencia', 'pt-BR', 'Devoção a São José; a oração é da encíclica Quamquam pluries (1889)')]) },
-    { id: 'descanso-eterno', titulo: 'Descanso eterno', nomesAlternativos: ['Oração pelos falecidos', 'Requiem aeternam'], tipo: 'oracao', intencoes: ['falecidos'], etiquetas: ['finados', 'almas'], versao: tradicional('descanso-eterno.tradicional', T.descansoEterno, [], 'Fórmula tradicional (Requiem aeternam). Fonte em pt-BR a registrar na revisão.') },
+    { id: 'descanso-eterno', titulo: 'Descanso eterno', nomesAlternativos: ['Oração pelos falecidos', 'Requiem aeternam'], tipo: 'oracao', intencoes: ['falecidos'], etiquetas: ['finados', 'almas'], versao: tradicional('descanso-eterno.opusdei', T.descansoEterno, [
+      f(OPUS, 'https://opusdei.org/pt-br/prayers/section/?section1=198', 'roteiro', 'pt-BR', 'Seção "Preces"; texto do app alinhado a esta página'),
+    ], 'Fórmula tradicional (Requiem aeternam).') },
     // Vida diária
-    { id: 'oferecimento-do-dia', titulo: 'Oferecimento do dia', nomesAlternativos: ['Oferecimento diário', 'Apostolado da Oração'], tipo: 'oracao', intencoes: [], etiquetas: ['manhã', 'Sagrado Coração'], versao: tradicional('oferecimento-do-dia.apostolado-oracao', T.oferecimentoDia, [], 'Fórmula tradicional do Apostolado da Oração; há várias. Fonte em pt-BR a registrar na revisão.') },
-    { id: 'bencao-mesa', titulo: 'Bênção antes das refeições', nomesAlternativos: ['Oração antes das refeições', 'Bênção da mesa'], tipo: 'oracao', intencoes: ['familia', 'agradecimento'], etiquetas: ['refeição', 'almoço', 'jantar'], versao: tradicional('bencao-mesa.tradicional', T.bencaoMesa, [], 'Fórmula breve tradicional ("Benedic, Domine"); há várias. Fonte em pt-BR a registrar na revisão.') },
-    { id: 'gracas-mesa', titulo: 'Ação de graças depois das refeições', nomesAlternativos: ['Agradecimento depois da refeição'], tipo: 'oracao', intencoes: ['familia', 'agradecimento'], etiquetas: ['refeição'], versao: tradicional('gracas-mesa.tradicional', T.gracasMesa, [], 'Fórmula breve tradicional ("Agimus tibi gratias"); há várias. Fonte em pt-BR a registrar na revisão.') },
+    { id: 'oferecimento-do-dia', titulo: 'Oferecimento do dia', nomesAlternativos: ['Oferecimento diário', 'Apostolado da Oração'], tipo: 'oracao', intencoes: [], etiquetas: ['manhã', 'Sagrado Coração'], versao: tradicional('oferecimento-do-dia.apostolado-oracao', T.oferecimentoDia, [
+      f('Apostolado da Oração Brasil – MEJ', 'https://aomej.org.br/oracoes/oferecimento-diario', 'existencia', 'pt-BR', 'Texto atual oficial é outro (dirigido a "Deus, nosso Pai")'),
+    ], 'Forma tradicional (Divino Coração de Jesus). Nenhuma fonte institucional pt-BR encontrada com esta redação: decidir na revisão entre manter (citando livro impresso) ou trocar pelo texto atual do Apostolado.') },
+    { id: 'bencao-mesa', titulo: 'Bênção antes das refeições', nomesAlternativos: ['Oração antes das refeições', 'Bênção da mesa'], tipo: 'oracao', intencoes: ['familia', 'agradecimento'], etiquetas: ['refeição', 'almoço', 'jantar'], versao: tradicional('bencao-mesa.tradicional', T.bencaoMesa, [
+      f(OPUS, 'https://opusdei.org/pt-br/prayers/section/?section1=198', 'existencia', 'pt-BR', 'Mais próxima, não idêntica: "a nós e a estes dons que da vossa liberalidade recebemos"'),
+    ], 'Fórmula breve tradicional ("Benedic, Domine"). A redação do app não coincide com a fonte: escolher na revisão.') },
+    { id: 'gracas-mesa', titulo: 'Ação de graças depois das refeições', nomesAlternativos: ['Agradecimento depois da refeição'], tipo: 'oracao', intencoes: ['familia', 'agradecimento'], etiquetas: ['refeição'], versao: tradicional('gracas-mesa.tradicional', T.gracasMesa, [
+      f(OPUS, 'https://opusdei.org/pt-br/prayers/section/?section1=198', 'existencia', 'pt-BR', 'Mais próxima, não idêntica: "Deus onipotente", "por todos os séculos dos séculos"'),
+    ], 'Fórmula breve tradicional ("Agimus tibi gratias"). A redação do app não coincide com a fonte: escolher na revisão.') },
     // Fátima
     { id: 'fatima-meu-deus-eu-creio', titulo: 'Oração do Anjo: Meu Deus, eu creio', nomesAlternativos: ['Meu Deus, eu creio, adoro, espero e amo-vos', 'Oração do Perdão'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Fátima', 'anjo'], versao: tradicional('fatima-meu-deus-eu-creio.fatima', T.anjoMeuDeus, [FONTE_FATIMA], 'Ensinada pelo Anjo aos pastorinhos (1916). Adaptada para o português do Brasil.') },
     { id: 'fatima-santissima-trindade', titulo: 'Oração do Anjo à Santíssima Trindade', nomesAlternativos: ['Santíssima Trindade, Pai, Filho e Espírito Santo'], tipo: 'oracao', intencoes: ['adoracao'], etiquetas: ['Fátima', 'anjo', 'Eucaristia'], versao: tradicional('fatima-santissima-trindade.fatima', T.anjoTrindade, [FONTE_FATIMA], 'Ensinada pelo Anjo aos pastorinhos (1916). Adaptada para o português do Brasil.') },

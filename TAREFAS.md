@@ -51,9 +51,13 @@ Pedido da Ana em 02/12/2026: o terço do oratório abre a aba Rezar, com terço 
 - [x] Novena: começar quando quiser, "Concluir o dia N" (toque duplo não pula), dias concluídos com data, ausência mantém progresso.
 - [x] Procedência por versão; "Ler na fonte" marcado como externo; inventário fora do app ([CATALOGO.md](CATALOGO.md)).
 - [x] Migração 2 (estado_oracao), sem tocar em preferencias.
+- [x] Configuração do APK de teste (eas.json, perfil preview) e roteiro [TESTE_ANDROID.md](TESTE_ANDROID.md).
+- [ ] Gerar o APK (eas build, login da Ana) e instalar.
 - [ ] **Aceite no Android**: tocar no terço do oratório → começar os mistérios de hoje → sair no meio de uma dezena (fechar o app) → voltar à conta certa.
 - [ ] TalkBack e fonte 200% no leitor do terço e na aba Rezar.
 - [ ] Revisão dos textos por padre/teólogo (todos em "revisão pendente").
-- [ ] Decidir sobre o Supabase (D14) e buscar fontes para os 21 itens do inventário.
+- [ ] Decidir sobre o Supabase (D14) e buscar fontes para os 20 itens do inventário.
+- [ ] Escolher a redação de Alma de Cristo, refeições e Oferecimento do dia (CATALOGO.md).
+- [ ] Pedir permissão por escrito se quiser uma novena com texto offline (D16).
 
 O Marco B (B2 a B5) continua na ordem acima depois do aceite desta etapa.

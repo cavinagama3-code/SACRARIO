@@ -1,6 +1,22 @@
 # Progresso
 
-## Último resultado verificado — 02/12/2026 (aba Rezar)
+## Último resultado verificado — 02/12/2026 (preparação do teste no Android)
+
+**Mudanças:**
+- Versão instalável: eas.json (perfil preview → .apk) e ndroid.package = com.sacrario.app (provisório).
+  O build roda na nuvem do Expo com a sua conta; roteiro em [TESTE_ANDROID.md](TESTE_ANDROID.md).
+- Novena de São José: sem edição com permissão de redistribuição → entra como "Ler na fonte"
+  (Rádio Canção Nova, nove dias) com acompanhamento de dias. Nenhuma novena tem texto no app (D16).
+- Seis orações sem fonte: fontes mais próximas registradas; São Miguel e Descanso eterno alinhados à fonte;
+  Alma de Cristo, refeições e Oferecimento do dia aguardam escolha (ver CATALOGO.md).
+- Supabase continua pausado.
+
+**Automatizado (passou):** 	sc sem erros; jest 11 suítes, 97 testes (novos: São José "dia 4 de 9" após
+reabrir; nenhuma novena com texto no app; busca "novena sao jose"); expo-doctor 20/20.
+
+**Ainda não verificado (depende do seu aparelho):** gerar o APK (exige seu login no Expo), instalar,
+modo avião, retomada na 6ª Ave-Maria após fechar o app, novena em modo avião, TalkBack e fonte 200%.
+## Resultado anterior — 02/12/2026 (aba Rezar)
 
 **Mudança:** o terço do oratório abre a aba **Rezar** (antes "Oração"), com:
 - Terço de hoje pela data civil local; outros mistérios; rosário completo (20 dezenas).

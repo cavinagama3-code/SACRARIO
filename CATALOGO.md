@@ -17,11 +17,11 @@ Situação em 02/12/2026. Nenhum item tem aprovação eclesiástica, licença ou
 | Categoria | Rezável offline | Ler na fonte | Inventário (aguarda texto ou fonte) | Total |
 |---|---|---|---|---|
 | Terços e coroas | 3 | 3 | 3 | 9 |
-| Novenas | 0 (6 com acompanhamento de dias) | 6 | 13 | 19 |
+| Novenas | 0 (7 com acompanhamento de dias) | 7 | 12 | 19 |
 | Orações, ladainhas e hinos | 28 | 9 | 5 | 42 |
-| **Total** | **31** | **18** | **21** | **70** |
+| **Total** | **31** | **19** | **20** | **70** |
 
-Aparecem no app: 49 itens (rezáveis + ler na fonte).
+Aparecem no app: 50 itens (rezáveis + ler na fonte).
 
 ## Terços e coroas
 
@@ -49,16 +49,30 @@ fonte, marca "Concluir o dia N", vê os dias concluídos e retoma quando puder.
 | Novena do Trabalho (São Josemaria) | Ler na fonte | Opus Dei | Nove títulos da fonte, em ordem; pode ser um dia por semana |
 | Novena da Família (São Josemaria) | Ler na fonte | Opus Dei (PDF na página) | |
 | Novena dos Enfermos (São Josemaria) | Ler na fonte | Opus Dei (PDF na página) | |
-| Novena à Beata Guadalupe Ortiz de Landázuri | Ler na fonte | Opus Dei (PDF na página) | Fonte indica devoção privada |
+| Novena à Beata Guadalupe Ortiz de Landázuri | Ler na fonte | Opus Dei (PDF na página) | Fonte indica devoção privada; composta pelo pe. Francisco Faus |
+| Novena de São José | Ler na fonte | Rádio Canção Nova (nove dias na página) | Sem autor/tradutor indicado; "todos os direitos reservados" |
 | São Sebastião | Inventário | A12 | Só divulgação |
 | Nossa Senhora de Lourdes | Inventário | A12 | Página da novena 404 |
-| São José | Inventário | A12 | Página da novena 404 |
 | Santo Expedito, Santo Antônio, N. Sra. do Carmo, Santo Agostinho, N. Sra. das Graças | Inventário | Editora Santuário | Só livreto à venda |
 | Pentecostes | Inventário | Editora Santuário | Nenhum resultado |
 | Nossa Senhora das Dores | Inventário | A12 | Notícia com trecho |
 | Nossa Senhora Aparecida — edição 2026 | Inventário | A12 | Edição anual (3 a 11/10/2026); só notícia |
 | Perpétuo Socorro — celebração perpétua semanal | Inventário | A12 (PDF 404) | Modalidade semanal, não nove dias seguidos |
 | Divina Misericórdia | Inventário | divinemercy.org (inglês) | Falta versão pt-BR |
+
+## Permissão para texto offline das novenas (pesquisa de 02/12/2026)
+
+Pergunta: existe edição completa em pt-BR **com permissão documentada** de redistribuição, para pôr os nove dias dentro do app? **Nenhuma.**
+
+| Fonte | Nove dias completos? | O que a fonte diz sobre reprodução |
+|---|---|---|
+| Novena de São José — Rádio Canção Nova | Sim | "Todos os direitos reservados"; sem termos de uso |
+| Novena de São José — A12 / Editora Santuário | Não (e-book pago) | Produto comercial |
+| Novena de São José — Diocese de São José dos Campos (PDF, 2021) | Sim (PDF) | Nenhuma licença encontrada; obra recente |
+| Teresinha e Natal (A12) | Sim | Política de direitos do A12 (16/10/2024): replicar só em **site**, com crédito e banner; outro meio exige autorização por escrito. Teresinha é de terceiro (Santuário Santa Terezinha). Natal: original de 1758, mas a tradução não tem tradutor nem data |
+| Trabalho, Família, Enfermos, Guadalupe (Opus Dei) | Trabalho na página; demais em PDF | Aviso legal (opusdei.org/pt-br/legal): reprodução só com autorização expressa (Fundación Studium / Fundación Scriptor) |
+
+Caminhos para ter uma novena offline: pedir autorização por escrito (A12: faleconosco@santuarionacional.com; Opus Dei: redaccion@opusdei.org) e guardar a resposta; ou uma tradução antiga com tradutor e data conhecidos e em domínio público.
 
 ## Orações, ladainhas e hinos
 
@@ -71,8 +85,20 @@ Bênção antes das refeições, Ação de graças depois das refeições, e qua
 oração à Santíssima Trindade, oferecimento dos sacrifícios e jaculatória.
 
 Onde há várias fórmulas (atos, ato de contrição, comunhão espiritual, oferecimento, refeições, Santo Anjo),
-o catálogo registra qual foi escolhida. Seis rezáveis ainda estão sem fonte pt-BR registrada
-(Alma de Cristo, São Miguel, Descanso eterno, Oferecimento do dia, as duas de refeição): a página do item diz isso.
+o catálogo registra qual foi escolhida.
+
+**As seis orações que estavam sem fonte pt-BR** (pesquisa de 02/12/2026; nenhuma coincidia palavra por palavra):
+
+| Oração | Fonte mais próxima | Situação no app |
+|---|---|---|
+| Alma de Cristo | Opus Dei, Livro de Orações (seção 197) e A12 | Redação do app mistura variantes ("Do inimigo maligno" + "por todos os séculos"). **Escolher uma na revisão** |
+| Oração a São Miguel (Leão XIII) | Canção Nova, Blog da Redação | **Texto alinhado** à fonte (só pontuação e "nosso refúgio"). Opus Dei/Vatican News usam tradução nova, diferente |
+| Descanso eterno | Opus Dei, Livro de Orações (seção 198, "Preces") | **Texto alinhado** à fonte ("brilhe sobre eles") |
+| Oferecimento do dia | Nenhuma com esta redação. Apostolado da Oração Brasil publica outro texto oficial | **Decisão sua**: manter a forma tradicional (citando livro impresso) ou trocar pelo texto atual do Apostolado |
+| Bênção antes das refeições | Opus Dei (seção 198): "a nós e a estes dons que da vossa liberalidade recebemos" | Redação do app difere; escolher na revisão |
+| Ação de graças depois das refeições | Opus Dei (seção 198): "Deus onipotente… por todos os séculos dos séculos" | Redação do app difere; escolher na revisão |
+
+Observação: as orações do Vatican News e o Compêndio no vatican.va estão em **pt-PT** ("Ámen", "Acto"); não servem de fonte pt-BR.
 
 **Ler na fonte (9), Livro de Orações do Opus Dei:** Credo Niceno-Constantinopolitano (seção 191),
 Te Deum (192), Adoro te devote, Tantum ergo (dentro do Pange lingua) e Visita ao Santíssimo (193),

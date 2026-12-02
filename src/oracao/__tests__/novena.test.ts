@@ -1,5 +1,5 @@
 import type { Armazenamento } from '@/persistencia/tipos';
-import { concluirDia, iniciarNovena, lerNovenaSalva, novenaConcluida, proximoDia } from '../novena';
+import { concluirDia, iniciarNovena, lerNovenaSalva, novenaConcluida, proximoDia, resumoNovena } from '../novena';
 import { lerFavoritos, lerNovena, lerSessao, salvarFavoritos, salvarNovena, salvarSessao } from '../repositorio';
 import { avancar, criarSessao, etapasDaSessao } from '../sessao';
 
@@ -66,6 +66,15 @@ describe('novena', () => {
     const lido = await lerNovena(arm, 'novena-trabalho');
     expect(lido).toEqual(p);
     expect(proximoDia(lido!)).toBe(3);
+  });
+
+  it('Novena de São José: dias 1 a 3, reabre e mostra "dia 4 de 9"', async () => {
+    const arm = armazenamentoFalso();
+    let p = iniciarNovena('novena-sao-jose', 'novena-sao-jose.radio-cancaonova', dia(1));
+    for (let d = 1; d <= 3; d++) p = concluirDia(p, d, 9, dia(d));
+    await salvarNovena(arm, p);
+    const lido = (await lerNovena(arm, 'novena-sao-jose'))!;
+    expect(resumoNovena(lido, 'Novena de São José', 9)).toBe('Novena de São José · dia 4 de 9');
   });
 
   it('dado salvo com buraco ou corrompido não pula dias', () => {

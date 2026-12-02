@@ -34,6 +34,23 @@ Se o celular não conectar (rede da faculdade, roteador que isola aparelhos), us
 
 Para ver no navegador: `npm run web` (útil para conferir layout; o alvo é o Android).
 
+## Versão instalável para teste (APK, funciona sem o computador)
+
+No Expo Go o código vem do computador; para testar em **modo avião** é preciso instalar o APK.
+O APK é gerado na nuvem do Expo (EAS Build, plano gratuito; exige uma conta Expo sua).
+O perfil `preview` do [eas.json](eas.json) gera um `.apk` com o código embutido.
+Identificador Android provisório: `com.sacrario.app` (trocar antes de publicar na loja, se quiser outro).
+
+```powershell
+npx eas-cli@latest login
+npx eas-cli@latest build -p android --profile preview
+```
+
+Na primeira vez o EAS pergunta se pode criar o projeto na sua conta e gerar a chave de assinatura
+Android: responda sim (a chave fica guardada no Expo). Ao terminar (alguns minutos na fila gratuita),
+aparecem um link e um QR code. Abra o link no celular, baixe o APK e instale (o Android pede para
+permitir "instalar apps desta fonte"). Roteiro de teste: [TESTE_ANDROID.md](TESTE_ANDROID.md).
+
 ## Verificações automáticas
 
 ```powershell

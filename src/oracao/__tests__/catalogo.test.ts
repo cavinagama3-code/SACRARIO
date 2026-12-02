@@ -21,7 +21,8 @@ describe('busca sem acento e sem maiúsculas', () => {
   });
 
   it('"Sao Jose" encontra a oração a São José', () => {
-    expect(ids('Sao Jose')[0]).toBe('oracao-sao-jose'); // antes das novenas de São Josemaria
+    // Os dois itens de São José vêm antes das novenas de São Josemaria.
+    expect(ids('Sao Jose').slice(0, 2).sort()).toEqual(['novena-sao-jose', 'oracao-sao-jose']);
   });
 
   it('"misericordia" encontra os dois terços, sem confundir os títulos', () => {
@@ -103,6 +104,15 @@ describe('catálogo editorial', () => {
     }
   });
 
+  it('nenhuma novena tem texto no app: sem permissão documentada de redistribuição (pesquisa de 02/12/2026)', () => {
+    const novenas = CATALOGO.filter((d) => d.categoria === 'novena').flatMap((d) => d.versoes);
+    expect(novenas.some((v) => v.disponibilidade === 'rezavel' || v.texto)).toBe(false);
+    const saoJose = versaoEmUso(devocaoPorId('novena-sao-jose')!);
+    expect(saoJose?.disponibilidade).toBe('fonte-externa');
+    expect(saoJose?.direitos).toBe('reservados-instituicao');
+    expect(ids('novena sao jose')[0]).toBe('novena-sao-jose');
+  });
+
   it('nenhum texto declara aprovação eclesiástica, imprimatur ou parceria', () => {
     const tudo = JSON.stringify(CATALOGO);
     expect(tudo).not.toMatch(/imprimatur|nihil obstat|aprovad[oa] pela|parceri/i);
@@ -111,7 +121,7 @@ describe('catálogo editorial', () => {
   it('contagem para o relatório', () => {
     expect(contagem()).toEqual({
       terco: { rezavel: 3, 'fonte-externa': 3, inventario: 3 },
-      novena: { rezavel: 0, 'fonte-externa': 6, inventario: 13 },
+      novena: { rezavel: 0, 'fonte-externa': 7, inventario: 12 },
       oracao: { rezavel: 28, 'fonte-externa': 9, inventario: 5 },
     });
   });
